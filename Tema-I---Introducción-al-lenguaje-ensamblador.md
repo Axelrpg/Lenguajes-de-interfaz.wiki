@@ -11,7 +11,7 @@ En conclusión, optimizar códigos y hardware, hacer ingeniería inversa, y comp
 ## Ley de Moore
 La Ley de Moore, formulada por Gordon E. Moore, establece que cada dos años aproximadamente se duplica el número de transistores en un microprocesador. Sin embargo, en la actualidad se ha llegado a un límite físico en la reducción del tamaño de los transistores, lo que podría estancar la Ley de Moore. Por esta razón, empresas como Google y Microsoft están investigando el uso de materiales alternativos, como el grafeno, para hacer transistores en el futuro.
 
-# 1.2 El procesador y sus registros internos.
+# 1.2 - El procesador y sus registros internos.
 ## Componentes principales de una computadora
 La CPU es la parte más importante de una computadora, es como su cerebro y se encarga de realizar cálculos y ejecutar programas. Está compuesta por tres partes: 
 * Una unidad de control que maneja el procesamiento de datos.
