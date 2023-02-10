@@ -116,3 +116,60 @@ Existen distintos métodos para saber qué causa una interrupción. El método "
 
 ## Ejemplos de interrupciones
 Estas son diferentes interrupciones en el sistema operativo que realizan diferentes tareas, como un solo paso, una interrupción no enmascarable, la impresión en pantalla, la gestión del reloj, servicios del sistema, funciones de entrada del teclado, entrada con Basic ROM, carga de arranque, gestión de la hora, control con una interrupción de teclado, finalización de un programa y funciones del ratón.
+
+# 1.5 - Llamadas a servicios del sistema
+Las llamadas al sistema son una forma de pedir servicios al sistema operativo. Cuando una llamada al sistema es invocada, el proceso actual se detiene y se guardan sus datos. Luego, el sistema operativo toma el control y realiza la tarea solicitada. Después de que la tarea se complete, el proceso original continúa su ejecución. Esto se hace a través de un código especial de la CPU que transfiere el control a código privilegiado específico.
+
+## Llamadas al sistema no bloqueantes
+Las llamadas no bloqueantes son aquellas en las que si la información requerida no está disponible, el proceso no se detiene, sino que regresa un valor especial indicando que la información no está disponible.
+
+## Llamadas al sistema bloqueantes
+Una llamada bloqueante hace que el programa se detenga hasta obtener una respuesta.
+
+## Tipos de llamadas al sistema
+### Control de procesos
+* terminar (end), abortar (abort).
+* cargar (load), ejecutar (execute).
+* crear procesos (create process o submit job), terminar procesos (terminate process).
+* fork: inicia un nuevo proceso.
+* exec: el programa se ejecuta.
+* obtener atributos del proceso (get process attributes), definir atributos del proceso (set process attributes).
+
+### Administración de archivos
+* crear archivos (create), borrar archivos (delete).
+* abrir (open), cerrar (close).
+* leer (read), escribir (write), reposicionar (reposition).
+* obtener atributos del archivo, definir atributos del archivo.
+
+### Administración de dispositivos
+* solicitar dispositivo (request), liberar dispositivo (release)
+* leer (read), escribir (write), reposicionar (reposition)
+* obtener atributos de dispositivo, definir atributos de dispositivo
+* conectar y desconectar dispositivos lógicamente.
+
+### Mantenimiento de la información
+* obtener la hora (time) o la fecha (date), definir la hora o la fecha
+* obtener datos del sistema, establecer datos del sistema
+* obtener los atributos de procesos, archivos o dispositivos
+* establecer los atributos de procesos, archivos o dispositivos
+
+### Comunicaciones
+* crear, eliminar conexiones de comunicación
+* enviar, recibir mensajes
+* transferir información de estado
+
+# 1.6 - Modos de direccionamiento
+Los modos de direccionamiento son una característica fundamental de los lenguajes de programación y se refieren a la forma en que un programa especifica la ubicación de un dato en la memoria. Hay varios modos de direccionamiento, incluyendo:
+* Direccionamiento directo: en el que la dirección de memoria se especifica explícitamente en el código.
+* Direccionamiento indirecto: en el que la dirección de memoria se especifica mediante un puntero o un registro que apunta a la dirección de memoria.
+* Direccionamiento relativo: en el que la dirección de memoria se especifica como una desviación desde un punto de referencia, como un registro o la dirección de inicio del segmento de memoria.
+* Direccionamiento por registro: en el que la dirección de memoria se almacena en un registro y se accede directamente a través de ese registro.
+* Direccionamiento por indexación: en el que la dirección de memoria se calcula mediante la suma de una dirección base y un offset.
+
+# 1.7 - Proceso de ensamblado y ligado
+El ensamblado es el proceso de traducción del código fuente escrito en un lenguaje de programación de bajo nivel, como ensamblador, a un formato de objeto. El formato de objeto es un archivo intermedio que contiene información sobre el código fuente, como las instrucciones y los datos, así como también información sobre las dependencias y las secciones del código.
+El ligado, también conocido como enlazado, es el proceso de combinar múltiples archivos de objeto en un solo archivo ejecutable. Durante el proceso de ligado, se resuelven las dependencias y se combinan las secciones del código para crear un archivo ejecutable completo que puede ser ejecutado por la computadora.
+En resumen, el ensamblado convierte el código fuente en un archivo de objeto, mientras que el ligado combina múltiples archivos de objeto en un archivo ejecutable listo para ser ejecutado.
+
+# 1.8 - Desplegado de mensajes en el monitor
+El despliegue de mensajes en el monitor se refiere a la acción de mostrar un mensaje o información en la pantalla o monitor del usuario. Este proceso es una parte importante de la comunicación entre el usuario y el sistema, ya que permite a los usuarios ver información y recibir instrucciones sobre cómo interactuar con el sistema. Los mensajes desplegados pueden incluir información sobre errores, advertencias, estados de la aplicación, entre otros.
