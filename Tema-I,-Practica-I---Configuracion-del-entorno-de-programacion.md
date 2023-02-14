@@ -18,14 +18,13 @@ La práctica se llevó a cabo sin problemas y el resultado fue positivo, ya que 
 ![2](https://user-images.githubusercontent.com/111660292/218636743-b415dc6c-4332-4c38-8f9c-636e356e543c.png)
 
 * Ahora, introducimos el comando "sudo apt install build-essential" para instalar todos los paquetes requeridos para compilar un paquete en Debian.
-file:///home/axel/Im%C3%A1genes/Capturas%20de%20pantalla/3.png
+![3](https://user-images.githubusercontent.com/111660292/218636931-8fbe0776-0144-4051-aea2-a10399e87e17.png)
 
 * Finalmente, instalamos Visual Studio Code, que podía ser instalado tanto usando la terminal o descargando el archivo ejecutable para Linux directamente de su página web. Una vez instalado, descargamos algunas extensiones para mejorar nuestra experiencia de programación en lenguaje ensamblador.
-file:///home/axel/Im%C3%A1genes/Capturas%20de%20pantalla/4.png
+![4](https://user-images.githubusercontent.com/111660292/218636974-cdfce4b0-db92-4721-90ea-ea8576d95859.png)
 
 * Para verificar que la instalación fue exitosa, se creó un archivo en Visual Studio Code y se le agregó la extensión ".asm". En el archivo se escribió un simple "Hola mundo" para luego ser ejecutado en la terminal de Linux.
-file:///home/axel/Im%C3%A1genes/Capturas%20de%20pantalla/5.png
-
+![5](https://user-images.githubusercontent.com/111660292/218637001-bd9b3aa5-a86c-4d04-91db-982e09f00ccc.png)
 
 # Resultados
 Después de crear el programa, ingresamos a la terminal de Linux y escribimos los comandos señalados en la imagen. Al final, logramos visualizar el mensaje previamente codificado, lo que significa que la práctica fue exitosa.
