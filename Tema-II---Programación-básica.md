@@ -14,3 +14,33 @@ Los ensambladores que permiten el uso de macros se denominan "ensambladores con 
 
 ### Microensambladores
 Los procesadores en las computadoras tienen un conjunto de instrucciones fijo que es interpretado de la misma manera. El programa que controla cómo se ejecutan estas instrucciones se llama microprograma y se usa un microensamblador para crearlo. Algunos procesadores pueden modificar su microprograma, y para hacerlo se utiliza un microensamblador.
+
+### Ensambladores de una fase
+Los ensambladores de un solo pase traducen una línea del programa fuente directamente a lenguaje máquina o la ejecutan como una pseudoinstrucción. Mientras lo hacen, también construyen una tabla de símbolos que incluye definiciones de variables y etiquetas. Estos ensambladores son simples y económicos, pero requieren que los símbolos se definan antes de que se usen para que las referencias a ellos en las instrucciones se traduzcan correctamente.
+
+### Ensambladores de dos fases
+Los ensambladores de dos fases se llaman así porque traducen el programa en dos etapas. En la primera etapa, leen el programa y construyen una tabla de símbolos. En la segunda etapa, vuelven a leer el programa y traducen todo, ya que conocen todos los símbolos y sus posiciones. Estos ensambladores son los más utilizados hoy en día.
+
+# 2.2 - Ciclos numéricos
+La arquitectura de los procesadores x86 usa segmentos de memoria para manejar la información, cada uno de 64kb. Esto se debe a que el tamaño máximo de un número que puede manejar el procesador es de 16 bits, lo que limita el acceso a solo 65536 localidades de memoria por registro. Para acceder a más memoria, la PC divide la memoria en segmentos de 65536 localidades cada uno y utiliza un registro para localizar cada segmento. Cada dirección de una casilla específica se forma con dos registros, lo que permite acceder a una gran cantidad de memoria. El ensamblador accede a los datos y las instrucciones a través de los registros DS, ES, SS y CS, tomando en cuenta la localización del segmento y la dirección del dato específico.
+
+# 2.3 - Captura básica de cadenas
+En el lenguaje ensamblador el tipo de dato cadena (string) no está definido, pero para fines de programación, una cadena es definida como un conjunto de localidades de memoria consecutivas que se reservan bajo el nombre de una variable.
+
+## Instrucciones para el manejo de strings
+
+### MOVSB
+Mueve un byte desde una localidad de memoria hasta otra.
+
+### MOVSW
+Mueve una palabra desde una localidad de memoria hasta otra.
+
+### LODS (cargar un byte o palabra)
+Este programa en MASM carga el registro acumulador (AX o AL) con el valor de la localidad de memoria determinada por DS:SI y se incrementa tras la transferencia. En el ejemplo, capturamos una cadena en un vector y la imprimimos varias veces según la preferencia del usuario. Este programa sirve para aprender cómo usar vectores en MASM. Los vectores se pueden declarar con cualquier tipo de dato y longitud específica, utilizando la palabra reservada "dup".
+
+# 2.4 - Comparación y prueba
+La instrucción CMP se utiliza para comparar dos campos de datos, uno de los cuales está contenido en un registro. Por otro lado, la instrucción CMPS compara el contenido de una localidad de memoria, incrementando o disminuyendo los registros SI y DI según la bandera de dirección. CMPS también establece las banderas AF, CF, OF, PF, SF y ZF. Con un prefijo REP y una longitud en CX, CMPS puede comparar cadenas de cualquier longitud. Sin embargo, CMPS realiza una comparación alfanumérica según los valores ASCII. Hay derivaciones de CMPS, como CMPSB para comparar bytes, CMPSD para palabras dobles y CMPSW para palabras.
+
+# 2.5 - Saltos
+Los programas a menudo repiten una serie de pasos hasta cumplir un requisito específico y utilizan la instrucción JMP para transferir el control de forma incondicional. Sin embargo, un programa con muchos saltos puede ser lento. Por otro lado, la instrucción LOOP usa el registro CX para disminuir automáticamente 1 en cada iteración.
+Si el valor en CX es cero, el control pasa a la siguiente instrucción; de lo contrario, el control pasa a la dirección indicada. La distancia del salto debe ser corta, de -128 a +127 bytes. Si la operación excede este límite, el ensamblador envía un mensaje de error.
