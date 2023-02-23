@@ -43,3 +43,22 @@ La instrucción CMP se utiliza para comparar dos campos de datos, uno de los cua
 
 # 2.5 - Saltos
 Los programas a menudo repiten una serie de pasos hasta cumplir un requisito específico y utilizan la instrucción JMP para transferir el control de forma incondicional. Sin embargo, un programa con muchos saltos puede ser lento. Por otro lado, la instrucción LOOP usa el registro CX para disminuir automáticamente 1 en cada iteración. Si el valor en CX es cero, el control pasa a la siguiente instrucción; de lo contrario, el control pasa a la dirección indicada. La distancia del salto debe ser corta, de -128 a +127 bytes. Si la operación excede este límite, el ensamblador envía un mensaje de error.
+
+# 2.6 - Ciclos condicionales
+# 2.7 - Incremento y decremento
+# 2.8 - Captura de cadenas con formato
+# 2.9 - Instrucciones aritméticas
+# 2.10 - Manipulación de la pila
+# 2.11 - Obtención de cadena con representación decimal
+# 2.12 - Instrucciones lógicas
+# 2.13 - Desplazamiento y rotación
+# 2.14 - Obtención de una cadena con la representación hexadecimal
+# 2.15 - Captura y almacenamiento de datos numéricos
+# 2.16 - Operaciones básicas sobre archivos de disco
+
+# Práctica #1 - Medio sumador en Minecraft utilizando compuertas lógicas básicas
+# Práctica #2 - Hola mundo en Ensamblador
+# Práctica #3 - Suma en Ensamblador
+# Práctica #4 - Resta en Ensamblador
+# Práctica #5 - Multiplicación en Ensamblador
+# Práctica #6 - División en Ensamblador
