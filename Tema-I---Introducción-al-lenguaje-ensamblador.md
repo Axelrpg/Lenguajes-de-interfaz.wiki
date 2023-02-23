@@ -173,3 +173,5 @@ En resumen, el ensamblado convierte el código fuente en un archivo de objeto, m
 
 # 1.8 - Desplegado de mensajes en el monitor
 El despliegue de mensajes en el monitor se refiere a la acción de mostrar un mensaje o información en la pantalla o monitor del usuario. Este proceso es una parte importante de la comunicación entre el usuario y el sistema, ya que permite a los usuarios ver información y recibir instrucciones sobre cómo interactuar con el sistema. Los mensajes desplegados pueden incluir información sobre errores, advertencias, estados de la aplicación, entre otros.
+
+# Practica #1
