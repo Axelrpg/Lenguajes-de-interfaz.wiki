@@ -90,6 +90,34 @@ Realizar la práctica de simulación de circuitos electrónicos en Minecraft fue
 * "The Half Adder" de All About Circuits: https://www.allaboutcircuits.com/textbook/digital/chpt-8/half-adder/
 
 # Práctica #2 - Hola mundo en Ensamblador
+## Resumen
+En esta práctica se profundiza en el conocimiento del funcionamiento del programa "Hola mundo" en Ensamblador, desglosando cada línea de código para comprender detalladamente su funcionamiento y los motivos detrás de cada instrucción utilizada.
+
+## Objetivo
+En esta práctica se busca comprender el funcionamiento de los registros y otros comandos fundamentales del lenguaje ensamblador, utilizando como ejemplo la creación del programa "Hola mundo". El objetivo es analizar detalladamente cada línea de código para entender mejor el propósito de cada instrucción.
+
+## Introducción
+En la segunda práctica, nos enfocaremos en el estudio detallado de la sintaxis básica del lenguaje Ensamblador, para lo cual crearemos un programa que imprimirá "Hola mundo" en la pantalla de la computadora. Durante el desarrollo de la práctica, se analizarán minuciosamente los registros que se utilizarán y se explicará el significado de cada instrucción o línea de código completa del programa.
+
+## Metodología
+En la sección ".data" de un programa en Ensamblador se definen los datos y variables a utilizar. En este caso, se declara una cadena de caracteres llamada "msg" que contiene el mensaje "Hola mundo" y un carácter de salto de línea. 
+
+La sección ".text" contiene el código principal del programa y es donde se llevan a cabo las operaciones que realiza el programa, como imprimir en pantalla. La etiqueta "_start" indica el punto de entrada del programa y se establecen los valores de los registros "edx", "ecx" y "ebx". "edx" se establece en la longitud de la cadena "msg", "ecx" se establece en la dirección de la cadena y "ebx" en 1 para indicar la salida estándar. 
+
+Las instrucciones "mov eax,4" y "int 0x80" realizan la llamada del sistema para escribir la cadena en la salida estándar, mientras que la instrucción "mov eax,1" y "int 0x80" hacen la llamada del sistema para salir del programa.
+
+## Resultados
+
+## Analisis
+En esta práctica logramos el objetivo de imprimir en la pantalla el mensaje "Hola mundo", que es un ejemplo clásico en el mundo de la programación. Además, al analizar línea por línea el código en Ensamblador utilizado para este propósito, logramos comprender mejor el funcionamiento de los registros, que son fundamentales en este lenguaje de programación.
+
+## Conclusiones
+En esta práctica hemos profundizado en nuestro conocimiento del lenguaje ensamblador, gracias a una explicación detallada y documentación útil. A través de nuestro análisis minucioso, pudimos comprender mejor los registros que se utilizan en ensamblador, así como la importancia de ciertas líneas de código, como la que se utiliza para la salida del programa. En general, hemos fortalecido nuestra comprensión y habilidades en ensamblador a través de esta práctica.
+
+## Referencias
+* "Hello, World!" program in assembly language: https://en.wikipedia.org/wiki/%22Hello,_World!%22_program#Assembly_language
+* "Hello, World!" in x86 assembly: https://cs.lmu.edu/~ray/notes/x86assembly/
+
 # Práctica #3 - Suma en Ensamblador
 # Práctica #4 - Resta en Ensamblador
 # Práctica #5 - Multiplicación en Ensamblador
