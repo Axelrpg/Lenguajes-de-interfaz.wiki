@@ -122,3 +122,26 @@ En esta práctica hemos profundizado en nuestro conocimiento del lenguaje ensamb
 # Práctica #4 - Resta en Ensamblador
 # Práctica #5 - Multiplicación en Ensamblador
 # Práctica #6 - División en Ensamblador
+## Resumen
+En esta práctica, se hizo uso de operadores aritméticos para realizar una operación matemática específica que en este caso fue una división entre dos números.
+
+## Objetivo
+En esta práctica, hemos explorado el uso del comando "div" en Ensamblador para realizar operaciones matemáticas, específicamente una división entre dos números. Además, se ha profundizado en la comprensión de cómo se realizan estas operaciones utilizando el lenguaje ensamblador.
+
+## Introducción
+En esta práctica, vamos a crear un programa en lenguaje ensamblador que permita la división de dos números y muestre el resultado obtenido en la pantalla. Para ello, se utilizarán las instrucciones específicas de ensamblador, como la "div", que es la encargada de realizar la operación de división, así como también se explorará la forma en que se pueden mostrar los resultados obtenidos en la consola. En resumen, se trabajará en el desarrollo de habilidades en programación en ensamblador para la realización de operaciones aritméticas más complejas.
+
+## Metodología
+En esta práctica utilizamos la sección .bss para reservar un byte en memoria para nuestra variable de resultado. En la sección principal del código, iniciamos el punto de entrada _start con instrucciones mov para establecer los valores iniciales de los registros bx, dx y ax en 2, 0 y 8 respectivamente. Es importante mencionar que al asignar un valor de 0 al registro dx, este se borra. Luego, utilizamos la función div para realizar la operación de división entre los valores almacenados en ax y bx, que en este caso son 8 y 4, respectivamente. El resultado de la división, que es 4, se almacena en el registro ax. A continuación, sumamos 48 al resultado para convertirlo a su representación ASCII correcta, de lo contrario se imprimiría un valor completamente diferente en la consola. Luego, movemos el resultado del registro ax a la variable de resultado correspondiente utilizando otra instrucción mov. Finalmente, hacemos las interrupciones del sistema necesarias para imprimir el resultado en la consola y terminar la ejecución del programa.
+
+## Resultados
+Es importante destacar que durante el proceso de desarrollo se intentaron diferentes enfoques para agregar un salto de línea al resultado final, sin embargo, cada uno de ellos resultó en errores que impedían la correcta compilación del código. Ante esta situación, se decidió dejar el programa sin el salto de línea y enfocarse en lograr el objetivo principal, que era realizar la división entre dos números y mostrar el resultado en la consola.
+
+## Análisis
+El programa en Ensamblador que realizamos logró cumplir su objetivo y se imprimió en la consola el resultado esperado, que en este caso fue un 4. Aunque se intentaron diferentes métodos para incluir un salto de línea, finalmente se optó por dejarlo sin él debido a que generaba errores al momento de ensamblar el código. En general, la práctica no presentó mayores complicaciones y se logró realizar la división entre dos números.
+
+## Conclusiones
+La práctica resultó bastante sencilla, pues sólo se trató de dividir dos números enteros para obtener un resultado también entero. La dificultad se presentó al intentar hacer un salto de línea, ya que al realizar modificaciones al código, éste fallaba al ensamblarlo. Sin embargo, a pesar de esta dificultad, se logró cumplir con el objetivo de la práctica. En mi opinión personal, el proceso resultó satisfactorio.
+
+## Referencias
+Maldonado, G., & Perfil, V. T. M. (s. f.). 1. División en lenguaje ensamblador. https://linterfazgmo.blogspot.com/2019/02/1-division.html
