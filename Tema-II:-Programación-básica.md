@@ -57,6 +57,34 @@ Los programas a menudo repiten una serie de pasos hasta cumplir un requisito esp
 # 2.16 - Operaciones básicas sobre archivos de disco
 
 # Práctica #1 - Medio sumador en Minecraft utilizando compuertas lógicas básicas
+## Resumen
+Se creó un sumador utilizando compuertas lógicas en Minecraft mediante la utilización de redstone y antorchas del mismo material, y se verificó que funcionara correctamente mediante una tabla de verdad.
+
+## Objetivo
+En esta actividad se busca entender cómo funcionan las compuertas lógicas mediante la construcción de un medio sumador utilizando Minecraft.
+
+## Introducción
+En la práctica se construirá un circuito electrónico llamado medio sumador en Minecraft, el cual es capaz de sumar dos números binarios y proporcionar el resultado y un valor de acarreo. Este tipo de sumador utiliza una puerta lógica XOR y una puerta lógica AND para llevar a cabo su función. Es importante destacar que esta práctica permitirá comprender mejor el funcionamiento de los sumadores y sus componentes.
+
+## Metodología
+### Compuerta XOR:
+La compuerta XOR (también conocida como OR exclusivo) es una compuerta lógica que produce una salida verdadera (1) si sus dos entradas son diferentes entre sí. Si las entradas son iguales, la salida será falsa (0). En otras palabras, la compuerta XOR devuelve 1 si y solo si hay una entrada de 1, pero no ambas entradas de 1. La representación común de la compuerta XOR es con el símbolo ⊕.
+
+### Compuerta AND:
+La compuerta AND es una compuerta lógica que produce una salida verdadera (1) solo si todas sus entradas son verdaderas (1). Si alguna de las entradas es falsa (0), la salida será falsa (0). En otras palabras, la compuerta AND devuelve 1 solo si todas las entradas son 1. La representación común de la compuerta AND es con el símbolo ∧.
+
+## Resultados
+
+
+## Análisis
+
+
+## Conclusiones
+
+
+## Referencias
+
+
 # Práctica #2 - Hola mundo en Ensamblador
 # Práctica #3 - Suma en Ensamblador
 # Práctica #4 - Resta en Ensamblador
