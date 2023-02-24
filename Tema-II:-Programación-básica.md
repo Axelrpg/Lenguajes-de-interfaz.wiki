@@ -78,7 +78,7 @@ Para construir un medio sumador en Minecraft, se necesitan materiales como polvo
 ![AND](https://user-images.githubusercontent.com/111660292/221292590-91aed437-9a0b-4506-ba76-ec9d62d87835.png)
 
 ## Resultados
-![2023-02-24_15 04 33](https://user-images.githubusercontent.com/111660292/221292374-d3ae99fd-5db3-4bc6-9376-13a0222892d2.png)
+![Medio sumador](https://user-images.githubusercontent.com/111660292/221292901-ee61744d-b5be-40ea-ade7-0477fc291ca4.png)
 
 ## Análisis
 La práctica fue exitosa al verificar que el medio sumador funcionaba correctamente siguiendo la tabla de verdad correspondiente. Por lo tanto, se puede concluir que se aplicaron adecuadamente las compuertas lógicas utilizadas en la construcción del circuito.
