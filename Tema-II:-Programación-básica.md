@@ -73,17 +73,21 @@ La compuerta XOR (también conocida como OR exclusivo) es una compuerta lógica 
 ### Compuerta AND:
 La compuerta AND es una compuerta lógica que produce una salida verdadera (1) solo si todas sus entradas son verdaderas (1). Si alguna de las entradas es falsa (0), la salida será falsa (0). En otras palabras, la compuerta AND devuelve 1 solo si todas las entradas son 1. La representación común de la compuerta AND es con el símbolo ∧.
 
+Para construir un medio sumador en Minecraft, se necesitan materiales como polvo de redstone, repetidores de redstone, antorchas de redstone, bloques de cualquier tipo, una compuerta XOR y una compuerta AND. Una vez que se construyen las compuertas, se pueden simular las entradas de 1's y 0's utilizando palancas. Al introducir los valores, se pueden observar las salidas "sum" y "carry" mediante componentes de salida como un pistón y lámparas de redstone. De acuerdo con la tabla de verdad, la lampara en la suma se activará si al menos una de las entradas es 1, mientras que la lámpara de redstone del acarreo solo se activará si ambas entradas son 1. Si las entradas son 0, ninguna de las salidas cambiará. La explicación del funcionamiento es fácil de seguir utilizando la tabla de verdad.
+
 ## Resultados
 
 
 ## Análisis
-
+La práctica fue exitosa al verificar que el medio sumador funcionaba correctamente siguiendo la tabla de verdad correspondiente. Por lo tanto, se puede concluir que se aplicaron adecuadamente las compuertas lógicas utilizadas en la construcción del circuito.
 
 ## Conclusiones
-
+Realizar la práctica de simulación de circuitos electrónicos en Minecraft fue muy interesante y útil para comprender mejor el funcionamiento de estos componentes. En mi opinión, es más fácil entender su operación al verlos en acción, en lugar de solo leer la teoría. Aunque la práctica tuvo cierta complejidad, ya que nunca había utilizado redstone para tareas tan complejas, fue divertido y desafiante. En general, considero que fue una experiencia positiva.
 
 ## Referencias
-
+* "Half Adder and Full Adder Circuits" de Electronics Hub: https://www.electronicshub.org/half-adder-and-full-adder-circuits/
+* "Digital Logic - Half Adder" de Tutorials Point: https://www.tutorialspoint.com/Digital-Logic/Half-Adder
+* "The Half Adder" de All About Circuits: https://www.allaboutcircuits.com/textbook/digital/chpt-8/half-adder/
 
 # Práctica #2 - Hola mundo en Ensamblador
 # Práctica #3 - Suma en Ensamblador
