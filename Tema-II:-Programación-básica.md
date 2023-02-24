@@ -69,14 +69,16 @@ En la práctica se construirá un circuito electrónico llamado medio sumador en
 ## Metodología
 ### Compuerta XOR:
 La compuerta XOR (también conocida como OR exclusivo) es una compuerta lógica que produce una salida verdadera (1) si sus dos entradas son diferentes entre sí. Si las entradas son iguales, la salida será falsa (0). En otras palabras, la compuerta XOR devuelve 1 si y solo si hay una entrada de 1, pero no ambas entradas de 1. La representación común de la compuerta XOR es con el símbolo ⊕.
+![XOR](https://user-images.githubusercontent.com/111660292/221292510-e7f6bb9c-e0b2-4674-bf5f-bfb9ce15852a.png)
 
 ### Compuerta AND:
 La compuerta AND es una compuerta lógica que produce una salida verdadera (1) solo si todas sus entradas son verdaderas (1). Si alguna de las entradas es falsa (0), la salida será falsa (0). En otras palabras, la compuerta AND devuelve 1 solo si todas las entradas son 1. La representación común de la compuerta AND es con el símbolo ∧.
 
 Para construir un medio sumador en Minecraft, se necesitan materiales como polvo de redstone, repetidores de redstone, antorchas de redstone, bloques de cualquier tipo, una compuerta XOR y una compuerta AND. Una vez que se construyen las compuertas, se pueden simular las entradas de 1's y 0's utilizando palancas. Al introducir los valores, se pueden observar las salidas "sum" y "carry" mediante componentes de salida como un pistón y lámparas de redstone. De acuerdo con la tabla de verdad, la lampara en la suma se activará si al menos una de las entradas es 1, mientras que la lámpara de redstone del acarreo solo se activará si ambas entradas son 1. Si las entradas son 0, ninguna de las salidas cambiará. La explicación del funcionamiento es fácil de seguir utilizando la tabla de verdad.
+![AND](https://user-images.githubusercontent.com/111660292/221292590-91aed437-9a0b-4506-ba76-ec9d62d87835.png)
 
 ## Resultados
-
+![2023-02-24_15 04 33](https://user-images.githubusercontent.com/111660292/221292374-d3ae99fd-5db3-4bc6-9376-13a0222892d2.png)
 
 ## Análisis
 La práctica fue exitosa al verificar que el medio sumador funcionaba correctamente siguiendo la tabla de verdad correspondiente. Por lo tanto, se puede concluir que se aplicaron adecuadamente las compuertas lógicas utilizadas en la construcción del circuito.
@@ -108,7 +110,7 @@ Las instrucciones "mov eax,4" y "int 0x80" realizan la llamada del sistema para 
 
 ## Resultados
 
-## Analisis
+## Análisis
 En esta práctica logramos el objetivo de imprimir en la pantalla el mensaje "Hola mundo", que es un ejemplo clásico en el mundo de la programación. Además, al analizar línea por línea el código en Ensamblador utilizado para este propósito, logramos comprender mejor el funcionamiento de los registros, que son fundamentales en este lenguaje de programación.
 
 ## Conclusiones
