@@ -121,8 +121,81 @@ En esta práctica hemos profundizado en nuestro conocimiento del lenguaje ensamb
 * "Hello, World!" in x86 assembly: https://cs.lmu.edu/~ray/notes/x86assembly/
 
 # Práctica #3 - Suma en Ensamblador
+## Resumen
+En esta práctica se aprendió cómo realizar la suma de dos números utilizando la instrucción "add" en lenguaje ensamblador. Esta operación nos permitió obtener el resultado de la suma de manera precisa y eficiente. Con cada práctica, se adquieren nuevos conocimientos sobre las operaciones que podemos realizar en lenguaje ensamblador.
+
+## Objetivo
+En esta práctica, se realiza una suma de dos números enteros en lenguaje ensamblador mediante el uso de la instrucción 'add'. El objetivo es obtener el resultado de dicha suma y mostrarlo en la consola. Con esto, se busca comprender el funcionamiento de la instrucción 'add' y cómo se puede utilizar en una práctica sencilla para realizar operaciones matemáticas en lenguaje ensamblador.
+
+## Introducción
+En esta práctica, estaremos explorando las operaciones elementales que se pueden realizar en el lenguaje ensamblador. En particular, realizaremos la suma de dos números y mostraremos el resultado en la salida de consola del sistema. Aunque puede parecer una práctica sencilla, puede ser desafiante dependiendo del resultado que queramos obtener.
+
+## Metodología
+La instrucción 'add' es usada en lenguaje ensamblador para realizar la suma entre dos operandos y almacenar el resultado en el primer operando. La sección '.data' es donde se declaran las variables y datos del programa, en este caso, la variable 'resultado'. La sección '.text' contiene el código principal del programa, en este caso, la función '_start'. En ella, se realiza la suma de dos números utilizando las instrucciones 'mov' y 'add', se convierte el resultado a su valor ASCII y se almacena en la variable 'resultado'. Luego, se usa la función 'write' para imprimir el valor en la consola y se finaliza el programa usando la función 'exit'.
+
+## Resultados
+Los resultados obtenidos en la práctica fueron satisfactorios, ya que se logró imprimir el resultado de la suma de dos números enteros en la salida de consola del sistema. La instrucción 'add' es fácil de entender y esta práctica no requiere de un alto nivel de habilidad y conocimiento. En conclusión, la práctica fue exitosa.
+
+## Análisis
+En términos generales, la práctica fue exitosa y se logró obtener el resultado esperado en la consola. Sin embargo, se encontró un pequeño obstáculo al querer que el programa soportara la suma de números de dos dígitos en lugar de uno, lo cual requirió un poco más de esfuerzo y comprensión en cuanto a las operaciones matemáticas en lenguaje ensamblador. En definitiva, esta práctica fue una buena introducción para comprender el funcionamiento de las operaciones matemáticas en este lenguaje.
+
+## Conclusiones
+El programa en sí es simple pero se complica cuando se busca soportar más dígitos en el resultado, ya que hay que convertirlo a su representación ASCII. En mi opinión, esta parte del código es la más difícil. Sin embargo, esta práctica de lenguaje ensamblador te obliga a reflexionar en la solución del problema, algo que no sucede con otros lenguajes, en los que este tipo de problemas son mucho más sencillos de resolver.
+
+## Referencias
+* https://www.tutorialspoint.com/assembly_programming/assembly_arithmetic_instructions.htm
+* "Addition using x86 assembly" por Stack Overflow: https://stackoverflow.com/questions/35264551/addition-using-x86-assembly
+
 # Práctica #4 - Resta en Ensamblador
+## Resumen
+En esta práctica se abordará la operación de resta de dos números enteros en lenguaje ensamblador, y se imprimirá el resultado en la consola del sistema. A través de esta actividad se podrá adquirir más conocimientos acerca de las distintas operaciones que se pueden llevar a cabo en este lenguaje de programación.
+
+## Objetivo
+En esta práctica se explorará otra operación básica en lenguaje ensamblador, la resta entre dos números enteros. Se utilizará la instrucción 'sub' para llevar a cabo la operación y se imprimirá el resultado en la consola del sistema. Esta práctica tiene como objetivo ayudar a comprender el funcionamiento de la instrucción 'sub' en el lenguaje ensamblador, a través de una práctica sencilla pero efectiva.
+
+## Introducción
+Se describe brevemente el funcionamiento del código para obtener el resultado de una resta entre dos números. Exponiendo línea a línea su explicación y mostrando los resultados obtenidos.
+
+## Metodologia
+La instrucción 'sub' en lenguaje ensamblador se usa para restar valores en operaciones aritméticas. En la sección de datos, definimos la variable 'resultado' como una cadena de caracteres con un salto de línea y un retorno de carro. En la sección de texto, establecemos el punto de entrada del programa y movemos los valores 8 y 5 a los registros 'eax' y 'ebx', respectivamente. Luego, restamos el valor de 'ebx' de 'eax' y agregamos 48 para obtener el resultado en su valor numérico en ASCII. Guardamos el resultado en la variable 'resultado' y configuramos los registros para llamar a la función del sistema 'write', que mostrará el resultado en la consola. Finalmente, hacemos uso de la función 'exit' para terminar la ejecución del programa.
+
+## Resultados
+Obtenemos el resultado de restar ambos números, obteniendo como resultado el valor de 3, como se puede ver a continuación:
+
+## Analisis
+En esta práctica, logramos realizar la operación de resta entre dos números enteros y obtener el resultado esperado. Sin embargo, cuando intentamos realizar la resta entre números más grandes y obtener un resultado negativo, la tarea se volvió un poco más complicada. Se puede notar que, aunque la programación de programas simples en otros lenguajes puede ser fácil, en lenguaje ensamblador sigue siendo un reto. A pesar de esto, el objetivo principal de la práctica fue alcanzado y se obtuvieron los resultados esperados.
+
+## Conclusiones
+El lenguaje ensamblador presenta un nivel de complejidad superior a otros lenguajes de programación, lo que lo hace más difícil de comprender. A pesar de esto, llevar a cabo prácticas como esta puede ayudarnos a continuar explorando este mundo tan diferente al que estamos acostumbrados. Es importante destacar que estas prácticas siempre suponen un reto, ya que el resultado que se espera obtener puede no ser fácil de conseguir.
+
+## Referencias
+## "Subtracting in Assembly" - Assembly Language Tutorials: https://www.tutorialspoint.com/assembly_programming/assembly_arithmetic_instructions.htm
+
 # Práctica #5 - Multiplicación en Ensamblador
+## Resumen
+En esta práctica, se aborda la multiplicación de dos números utilizando lenguaje ensamblador, al igual que en prácticas anteriores, pero en esta ocasión, el enfoque está en la operación de multiplicación en lugar de suma o resta. El resultado obtenido se muestra en la consola del sistema, y se busca familiarizarse más con las operaciones aritméticas en este lenguaje.
+
+## Objetivo
+En este ejercicio se busca desarrollar una comprensión sobre cómo multiplicar dos números en lenguaje ensamblador, haciendo uso de la instrucción 'mul' y sus propiedades. Se aplicará este conocimiento en una práctica corta que permitirá poner en práctica los conceptos aprendidos en la teoría. De esta manera, se podrá fortalecer la comprensión sobre el tema y afianzar los conocimientos adquiridos durante el proceso de aprendizaje.
+
+## Introducción
+En esta práctica se realizará un programa en el que se multiplicarán dos números y se mostrará su resultado en la consola. Este proceso será similar a las prácticas anteriores en este tema, pero en lugar de sumar o restar, se multiplicará.
+
+## Metodologia
+En ensamblador, la instrucción "mul" se utiliza para multiplicar dos números enteros sin signo y almacenar el resultado en un registro específico. El código que se muestra realiza una multiplicación de dos números (3 y 3), almacena el resultado en un registro y luego lo convierte a su representación ASCII para poder mostrarlo en consola. Se utiliza la función de escritura del sistema para mostrar el resultado y luego se llama a la función de salida para salir del programa. Es importante destacar que la sintaxis de la instrucción "mul" varía según la arquitectura de la CPU que se esté utilizando.
+
+## Resultados
+Se obtiene el resultado de multiplicar dos números 3 entre sí, dicho resultado es de 9 y es el mostrado en la imagen siguiente:
+
+## Análisis
+Esta práctica resultó fácil de llevar a cabo, puesto que no implicaba mucha complejidad en términos de programación y se logró obtener los resultados deseados sin enfrentar dificultades.
+
+## Conclusiones
+Aunque a simple vista esta práctica puede parecer fácil, al trabajar con ensamblador nos damos cuenta de que incluso las tareas más simples en otros lenguajes pueden ser complicadas. Sin embargo, siempre hay una manera de superar los desafíos que surgen en el proceso y podemos considerar que hemos completado con éxito esta práctica.
+
+## Referencias
+* Multiplicación en lenguaje ensamblador. (2013, 11 julio). Cursos gratis. https://conocimientosweb.net/dcmt/ficha17058.html
+
 # Práctica #6 - División en Ensamblador
 ## Resumen
 En esta práctica, se hizo uso de operadores aritméticos para realizar una operación matemática específica que en este caso fue una división entre dos números.
