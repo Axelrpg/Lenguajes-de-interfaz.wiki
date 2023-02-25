@@ -102,6 +102,8 @@ En esta práctica se busca comprender el funcionamiento de los registros y otros
 En la segunda práctica, nos enfocaremos en el estudio detallado de la sintaxis básica del lenguaje Ensamblador, para lo cual crearemos un programa que imprimirá "Hola mundo" en la pantalla de la computadora. Durante el desarrollo de la práctica, se analizarán minuciosamente los registros que se utilizarán y se explicará el significado de cada instrucción o línea de código completa del programa.
 
 ## Metodología
+![Screenshot from 2023-02-24 23-24-49](https://user-images.githubusercontent.com/111660292/221340298-0b399115-9fc2-48ac-84f0-cf79b92f8271.png)
+
 En la sección ".data" de un programa en Ensamblador se definen los datos y variables a utilizar. En este caso, se declara una cadena de caracteres llamada "msg" que contiene el mensaje "Hola mundo" y un carácter de salto de línea. 
 
 La sección ".text" contiene el código principal del programa y es donde se llevan a cabo las operaciones que realiza el programa, como imprimir en pantalla. La etiqueta "_start" indica el punto de entrada del programa y se establecen los valores de los registros "edx", "ecx" y "ebx". "edx" se establece en la longitud de la cadena "msg", "ecx" se establece en la dirección de la cadena y "ebx" en 1 para indicar la salida estándar. 
@@ -109,6 +111,7 @@ La sección ".text" contiene el código principal del programa y es donde se lle
 Las instrucciones "mov eax,4" y "int 0x80" realizan la llamada del sistema para escribir la cadena en la salida estándar, mientras que la instrucción "mov eax,1" y "int 0x80" hacen la llamada del sistema para salir del programa.
 
 ## Resultados
+![Screenshot from 2023-02-24 23-32-15](https://user-images.githubusercontent.com/111660292/221340306-b98e76cd-e947-40e9-b1c5-248bd7b53a19.png)
 
 ## Análisis
 En esta práctica logramos el objetivo de imprimir en la pantalla el mensaje "Hola mundo", que es un ejemplo clásico en el mundo de la programación. Además, al analizar línea por línea el código en Ensamblador utilizado para este propósito, logramos comprender mejor el funcionamiento de los registros, que son fundamentales en este lenguaje de programación.
@@ -131,9 +134,13 @@ En esta práctica, se realiza una suma de dos números enteros en lenguaje ensam
 En esta práctica, estaremos explorando las operaciones elementales que se pueden realizar en el lenguaje ensamblador. En particular, realizaremos la suma de dos números y mostraremos el resultado en la salida de consola del sistema. Aunque puede parecer una práctica sencilla, puede ser desafiante dependiendo del resultado que queramos obtener.
 
 ## Metodología
+![Screenshot from 2023-02-24 23-25-43](https://user-images.githubusercontent.com/111660292/221340312-cca520a7-0b3c-41e2-a392-9d43ad0149b7.png)
+
 La instrucción 'add' es usada en lenguaje ensamblador para realizar la suma entre dos operandos y almacenar el resultado en el primer operando. La sección '.data' es donde se declaran las variables y datos del programa, en este caso, la variable 'resultado'. La sección '.text' contiene el código principal del programa, en este caso, la función '_start'. En ella, se realiza la suma de dos números utilizando las instrucciones 'mov' y 'add', se convierte el resultado a su valor ASCII y se almacena en la variable 'resultado'. Luego, se usa la función 'write' para imprimir el valor en la consola y se finaliza el programa usando la función 'exit'.
 
 ## Resultados
+![Screenshot from 2023-02-24 23-28-21](https://user-images.githubusercontent.com/111660292/221340324-3af6d8a7-48c3-404a-b5eb-7f4c62bbe4b5.png)
+
 Los resultados obtenidos en la práctica fueron satisfactorios, ya que se logró imprimir el resultado de la suma de dos números enteros en la salida de consola del sistema. La instrucción 'add' es fácil de entender y esta práctica no requiere de un alto nivel de habilidad y conocimiento. En conclusión, la práctica fue exitosa.
 
 ## Análisis
@@ -156,10 +163,14 @@ En esta práctica se explorará otra operación básica en lenguaje ensamblador,
 ## Introducción
 Se describe brevemente el funcionamiento del código para obtener el resultado de una resta entre dos números. Exponiendo línea a línea su explicación y mostrando los resultados obtenidos.
 
-## Metodologia
+## Metodología
+![Screenshot from 2023-02-24 23-26-25](https://user-images.githubusercontent.com/111660292/221340334-ec82831b-8b0d-4609-9266-e5270b4eec5e.png)
+
 La instrucción 'sub' en lenguaje ensamblador se usa para restar valores en operaciones aritméticas. En la sección de datos, definimos la variable 'resultado' como una cadena de caracteres con un salto de línea y un retorno de carro. En la sección de texto, establecemos el punto de entrada del programa y movemos los valores 8 y 5 a los registros 'eax' y 'ebx', respectivamente. Luego, restamos el valor de 'ebx' de 'eax' y agregamos 48 para obtener el resultado en su valor numérico en ASCII. Guardamos el resultado en la variable 'resultado' y configuramos los registros para llamar a la función del sistema 'write', que mostrará el resultado en la consola. Finalmente, hacemos uso de la función 'exit' para terminar la ejecución del programa.
 
 ## Resultados
+![Screenshot from 2023-02-24 23-30-51](https://user-images.githubusercontent.com/111660292/221340348-384ca3bf-1c68-4e07-a194-6b50ba4ea6c9.png)
+
 Obtenemos el resultado de restar ambos números, obteniendo como resultado el valor de 3, como se puede ver a continuación:
 
 ## Analisis
@@ -181,10 +192,14 @@ En este ejercicio se busca desarrollar una comprensión sobre cómo multiplicar 
 ## Introducción
 En esta práctica se realizará un programa en el que se multiplicarán dos números y se mostrará su resultado en la consola. Este proceso será similar a las prácticas anteriores en este tema, pero en lugar de sumar o restar, se multiplicará.
 
-## Metodologia
+## Metodología
+![Screenshot from 2023-02-24 23-27-03](https://user-images.githubusercontent.com/111660292/221340354-039e8529-0da1-42d2-93c9-46774edac0e5.png)
+
 En ensamblador, la instrucción "mul" se utiliza para multiplicar dos números enteros sin signo y almacenar el resultado en un registro específico. El código que se muestra realiza una multiplicación de dos números (3 y 3), almacena el resultado en un registro y luego lo convierte a su representación ASCII para poder mostrarlo en consola. Se utiliza la función de escritura del sistema para mostrar el resultado y luego se llama a la función de salida para salir del programa. Es importante destacar que la sintaxis de la instrucción "mul" varía según la arquitectura de la CPU que se esté utilizando.
 
 ## Resultados
+![Screenshot from 2023-02-24 23-30-51](https://user-images.githubusercontent.com/111660292/221340373-3a4c8580-2acf-4abb-afa2-b40953a2cd08.png)
+
 Se obtiene el resultado de multiplicar dos números 3 entre sí, dicho resultado es de 9 y es el mostrado en la imagen siguiente:
 
 ## Análisis
@@ -207,9 +222,13 @@ En esta práctica, hemos explorado el uso del comando "div" en Ensamblador para 
 En esta práctica, vamos a crear un programa en lenguaje ensamblador que permita la división de dos números y muestre el resultado obtenido en la pantalla. Para ello, se utilizarán las instrucciones específicas de ensamblador, como la "div", que es la encargada de realizar la operación de división, así como también se explorará la forma en que se pueden mostrar los resultados obtenidos en la consola. En resumen, se trabajará en el desarrollo de habilidades en programación en ensamblador para la realización de operaciones aritméticas más complejas.
 
 ## Metodología
+![Screenshot from 2023-02-24 23-27-29](https://user-images.githubusercontent.com/111660292/221340374-ac72e358-da02-40ba-b2d2-64fe08e23332.png)
+
 En esta práctica utilizamos la sección .bss para reservar un byte en memoria para nuestra variable de resultado. En la sección principal del código, iniciamos el punto de entrada _start con instrucciones mov para establecer los valores iniciales de los registros bx, dx y ax en 2, 0 y 8 respectivamente. Es importante mencionar que al asignar un valor de 0 al registro dx, este se borra. Luego, utilizamos la función div para realizar la operación de división entre los valores almacenados en ax y bx, que en este caso son 8 y 4, respectivamente. El resultado de la división, que es 4, se almacena en el registro ax. A continuación, sumamos 48 al resultado para convertirlo a su representación ASCII correcta, de lo contrario se imprimiría un valor completamente diferente en la consola. Luego, movemos el resultado del registro ax a la variable de resultado correspondiente utilizando otra instrucción mov. Finalmente, hacemos las interrupciones del sistema necesarias para imprimir el resultado en la consola y terminar la ejecución del programa.
 
 ## Resultados
+![Screenshot from 2023-02-24 23-31-01](https://user-images.githubusercontent.com/111660292/221340383-b43f7a51-4da6-47b6-88dd-e90af9110e30.png)
+
 Es importante destacar que durante el proceso de desarrollo se intentaron diferentes enfoques para agregar un salto de línea al resultado final, sin embargo, cada uno de ellos resultó en errores que impedían la correcta compilación del código. Ante esta situación, se decidió dejar el programa sin el salto de línea y enfocarse en lograr el objetivo principal, que era realizar la división entre dos números y mostrar el resultado en la consola.
 
 ## Análisis
