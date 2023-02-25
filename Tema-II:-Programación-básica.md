@@ -169,7 +169,8 @@ Se describe brevemente el funcionamiento del código para obtener el resultado d
 La instrucción 'sub' en lenguaje ensamblador se usa para restar valores en operaciones aritméticas. En la sección de datos, definimos la variable 'resultado' como una cadena de caracteres con un salto de línea y un retorno de carro. En la sección de texto, establecemos el punto de entrada del programa y movemos los valores 8 y 5 a los registros 'eax' y 'ebx', respectivamente. Luego, restamos el valor de 'ebx' de 'eax' y agregamos 48 para obtener el resultado en su valor numérico en ASCII. Guardamos el resultado en la variable 'resultado' y configuramos los registros para llamar a la función del sistema 'write', que mostrará el resultado en la consola. Finalmente, hacemos uso de la función 'exit' para terminar la ejecución del programa.
 
 ## Resultados
-![Screenshot from 2023-02-24 23-30-51](https://user-images.githubusercontent.com/111660292/221340348-384ca3bf-1c68-4e07-a194-6b50ba4ea6c9.png)
+![Screenshot from 2023-02-24 23-30-34](https://user-images.githubusercontent.com/111660292/221340456-9dca92e0-2178-4c2f-b711-c1aa3da5707d.png)
+
 
 Obtenemos el resultado de restar ambos números, obteniendo como resultado el valor de 3, como se puede ver a continuación:
 
@@ -180,7 +181,7 @@ En esta práctica, logramos realizar la operación de resta entre dos números e
 El lenguaje ensamblador presenta un nivel de complejidad superior a otros lenguajes de programación, lo que lo hace más difícil de comprender. A pesar de esto, llevar a cabo prácticas como esta puede ayudarnos a continuar explorando este mundo tan diferente al que estamos acostumbrados. Es importante destacar que estas prácticas siempre suponen un reto, ya que el resultado que se espera obtener puede no ser fácil de conseguir.
 
 ## Referencias
-## "Subtracting in Assembly" - Assembly Language Tutorials: https://www.tutorialspoint.com/assembly_programming/assembly_arithmetic_instructions.htm
+* "Subtracting in Assembly" - Assembly Language Tutorials: https://www.tutorialspoint.com/assembly_programming/assembly_arithmetic_instructions.htm
 
 # Práctica #5 - Multiplicación en Ensamblador
 ## Resumen
