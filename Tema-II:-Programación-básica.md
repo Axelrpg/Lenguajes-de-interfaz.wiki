@@ -293,6 +293,8 @@ El objetivo de esta práctica es comprender el funcionamiento, aprender y conoce
 El comando shl en ensamblador se utiliza para desplazar los bits hacia la izquierda de un operando mediante un desplazamiento lógico. Los bits menos significativos se rellenan con ceros mientras que los bits más significativos se pierden. Esto se puede utilizar para operaciones aritméticas como multiplicación o división por potencias de dos. En esta práctica, crearemos un programa en ensamblador que utilice un operando y un contador para realizar el desplazamiento de bits hacia la izquierda.
 
 ## Metodología
+![image](https://user-images.githubusercontent.com/111660292/222877295-fc1b2640-5172-4575-8a4f-c1bb9717c995.png)
+
 El código en ensamblador comienza con la definición de las secciones .data y .bss, donde se definen las variables necesarias para el programa. La sección .text es el punto de entrada del programa, donde se inicia la ejecución.
 
 En este caso, el programa utiliza la instrucción shl para desplazar bits hacia la izquierda en el registro ebx, lo que equivale a multiplicar por dos. Luego, se agrega el valor ASCII del número 4 al registro ebx y se almacena en la variable resultado.
@@ -302,6 +304,7 @@ Para imprimir el resultado, se llama a la función write del sistema y se utiliz
 Finalmente, se utiliza la función write y exit para imprimir un salto de línea y terminar el programa con la función exit. Los valores 1 y 0 se cargan en los registros eax y ebx antes de salir del programa.
 
 ## Resultados
+![image](https://user-images.githubusercontent.com/111660292/222877339-73701d4b-a4a3-4e4e-ba9d-b7de51509296.png)
 
 ## Análisis
 Obtuvimos como resultado lo que se esperaba, un 4 impreso en la consola del sistema. En comparación a anteriores prácticas, en esta se logró finalmente un salto de línea.
@@ -323,11 +326,16 @@ El objetivo de esta práctica es comprender el funcionamiento, aprender y conoce
 La instrucción "shr" en lenguaje ensamblador es una operación que desplaza los bits de un operando hacia la derecha de manera lógica, lo que significa que los bits menos significativos se pierden y se rellenan con ceros los bits más significativos. Esta operación puede ser útil para realizar cálculos aritméticos como multiplicaciones o divisiones por potencias de dos. En esta práctica, vamos a crear un programa en ensamblador que realiza el desplazamiento hacia la derecha utilizando un operando y un contador.
 
 ## Metodología
+![image](https://user-images.githubusercontent.com/111660292/222877360-d25c6eeb-84c5-4481-8028-6e9dc0523cd7.png)
+
 En esta práctica en Ensamblador, vamos a realizar un programa que haga uso de la instrucción shr, la cual permite realizar un desplazamiento lógico hacia la derecha de los bits de un operando. Primero, definimos las variables necesarias para la ejecución del programa, y luego iniciamos la ejecución del programa. En este caso, movemos el valor 2 al registro ebx, y realizamos un desplazamiento hacia la derecha en el mismo registro utilizando la instrucción shr ebx, 1, lo que equivale a dividir por 2. De esta manera, el registro ebx posee un valor de 1. A continuación, sumamos 48 al valor de ebx con la instrucción add ebx, 48, para que corresponda al valor ASCII del número 1. Luego, almacenamos el valor del registro ebx en nuestra variable resultado con la instrucción mov [resultado], ebx.
 
 Finalmente, hacemos uso de la función write del sistema para imprimir el resultado, utilizando el número 4. Llamamos a la función exit con el número 1, e invocamos la interrupción en el sistema con int 0x80 para llamar a la función de escribir. Después, llamamos al salto de línea con las funciones write y exit, y terminamos el programa con la función exit para finalizarlo, cargando los valores 1 y 0 en los registros eax y ebx antes de salir.
 
-## Analisis
+## Resultados
+![image](https://user-images.githubusercontent.com/111660292/222877438-2308fb7d-13ee-4bc5-a285-2c30718479cf.png)
+
+## Análisis
 Obtuvimos como resultado lo que se esperaba, un 1 impreso en la consola del sistema. Al ser una práctica similar a la anterior no hubo muchas complicaciones.
 
 ## Conclusiones
@@ -347,9 +355,14 @@ El objetivo de esta práctica es aprender y conocer el funcionamiento de uno de 
 La instrucción rol en Ensamblador es una herramienta que permite realizar un desplazamiento rotatorio hacia la izquierda de los bits de un operando. Es decir, los bits se moverán una cantidad determinada de posiciones hacia la izquierda y el bit más significativo se moverá al flag C y al bit menos significativo del operando. Esta instrucción puede ser útil para realizar operaciones aritméticas como multiplicaciones o divisiones por potencias de dos, tanto con signo como sin signo. Con el objetivo de entender mejor su funcionamiento, se llevará a cabo una práctica en la que se utilizará esta instrucción.
 
 ## Metodología
+![image](https://user-images.githubusercontent.com/111660292/222877445-13308050-fd9c-4c96-ac65-e88d5c0e1cbe.png)
+
 En este programa en Ensamblador, se utiliza el comando rol para realizar una rotación circular a la izquierda de los bits en el registro BL. Posteriormente, se suma 48 a dicho registro para convertir el valor al correspondiente en la tabla ASCII y se almacena el resultado en la variable definida en la sección .bss.
 
 Luego, se llama a la función write del sistema para imprimir el resultado en pantalla y a la función exit para salir del programa. Se utiliza la interrupción del sistema int 0x80 para invocar la función de escribir. Se imprime un salto de línea utilizando la función write y se termina el programa con la función exit. Por último, se cargan los valores 1 y 0 en los registros eax y ebx antes de salir.
+
+## Resultados
+![image](https://user-images.githubusercontent.com/111660292/222877463-d66cbc44-6d89-4322-a7c8-466ab2e105d7.png)
 
 ## Análisis
 De acuerdo al valor que introducimos, el que nos imprima un 1 al correr el programa es bastante acertado y lo esperado. Esto sucede ya que el 128 almacenado en el registro bl equivale a 10000000 en binario. Al aplicar una rotación hacia la izquierda el bit más significativo se mueve al extremo derecho por lo que al final tenemos como valor final un 1 (00000001 en binario).
@@ -371,6 +384,9 @@ El objetivo de esta práctica es aprender y conocer el funcionamiento de uno de 
 En Ensamblador, la instrucción ror se utiliza para rotar hacia la derecha los bits de un operando. Durante la rotación, el bit menos significativo del operando se desplaza al bit más significativo y al flag C. El comando ror puede ser muy útil para realizar operaciones aritméticas como multiplicaciones o divisiones por potencias de dos con o sin signo. En resumen, la instrucción ror permite realizar desplazamientos rotatorios hacia la derecha en lugar de hacia la izquierda, lo que puede ser útil en diferentes situaciones de programación en Ensamblador.
 
 ## Metodología
+![image](https://user-images.githubusercontent.com/111660292/222877480-33aee241-a6ad-4ed9-af95-d5766fffd423.png)
+![image](https://user-images.githubusercontent.com/111660292/222877485-58f2f3e9-3892-4c96-aa10-69e3acb28d5e.png)
+
 En la sección .data, definimos las variables que se usarán en el programa, que en este caso son solo para un salto de línea.
 
 En la sección .bss, se define la variable resultado, la cual al ser almacenada en esta sección, se reserva un byte en memoria para guardar la variable.
@@ -381,7 +397,10 @@ Después, se almacena el valor del registro BL en la variable resultado con la i
 
 Para imprimir el resultado, se utiliza la función write del sistema con el número 4. Luego se llama a la función exit con el valor 1 para finalizar el programa, y se invoca la interrupción del sistema con int 0x80 para llamar a la función de escritura. Finalmente, se llama a la función write y exit de nuevo para imprimir un salto de línea y terminar el programa con la función exit, cargando los valores 1 y 0 en los registros eax y ebx antes de salir.
 
-## Analisis
+## Resultados
+![image](https://user-images.githubusercontent.com/111660292/222877525-d571315d-af2a-4372-b01b-fcb1ca47d919.png)
+
+## Análisis
 De acuerdo al valor que introducimos, el que nos imprima una p al correr el programa es bastante acertado. Esto sucede ya que el 128 almacenado en el registro bl equivale a 10000000 en binario. Al aplicar una rotación hacia la derecha el bit más significativo se mueve al extremo menos significativo mientras que los demás bits se mueven hacia la derecha por lo que al final tenemos como valor final un 64 (01000000 en binario). Después de realizar la suma del 48 nos queda un valor de 112 (01110000 en binario). Siendo el 112 correspondiente al carácter 'p' en la tabla ASCII.
 
 ## Conclusiones
