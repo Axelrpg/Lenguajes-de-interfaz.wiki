@@ -45,10 +45,48 @@ La instrucción CMP se utiliza para comparar dos campos de datos, uno de los cua
 Los programas a menudo repiten una serie de pasos hasta cumplir un requisito específico y utilizan la instrucción JMP para transferir el control de forma incondicional. Sin embargo, un programa con muchos saltos puede ser lento. Por otro lado, la instrucción LOOP usa el registro CX para disminuir automáticamente 1 en cada iteración. Si el valor en CX es cero, el control pasa a la siguiente instrucción; de lo contrario, el control pasa a la dirección indicada. La distancia del salto debe ser corta, de -128 a +127 bytes. Si la operación excede este límite, el ensamblador envía un mensaje de error.
 
 # 2.6 - Ciclos condicionales
+Los ciclos condicionales son una herramienta fundamental en la programación, ya que permiten a los programas tomar decisiones basadas en condiciones específicas. En términos generales, los ciclos condicionales son una estructura de control de flujo que indica al programa qué hacer si se cumple una condición determinada, y qué hacer si no se cumple. La instrucción "if" es una de las formas más comunes de ciclos condicionales, ya que permite evaluar una condición y ejecutar un bloque de código específico si la condición es verdadera. En algunos lenguajes de programación, también se utiliza la instrucción "else" para ejecutar un bloque de código diferente si la condición es falsa. En ensamblador, existen diferentes ciclos condicionales, cada uno con su propia sintaxis y forma de uso.
+
+* Loop: La instrucción loop decrementa CX en 1, y transfiere el flujo del programa a la etiqueta dada como operando si CX es diferente a 1.
+* Loope: Esta instrucción decrementa CX en 1. Si CX es diferente a cero y ZF es igual a 1, entonces el flujo del programa se transfiere a la etiqueta indicada como operando.
+* Loopne: Esta instrucción decrementa en uno a CX y transfiere el flujo del programa solo si ZF es diferente a 0. 
+
 # 2.7 - Incremento y decremento
+Las instrucciones de INC y DEC son fundamentales para realizar operaciones con registros en programación. INC se utiliza para aumentar el valor de un registro o posición de memoria en una unidad, mientras que DEC se utiliza para disminuirlo en una unidad. Estas instrucciones son esenciales para la realización de operaciones matemáticas y manipulación de datos en el lenguaje de programación.
+
 # 2.8 - Captura de cadenas con formato
+La captura de cadenas con formato es una técnica muy útil en programación para leer datos de entrada en un formato particular. Esta técnica permite manipular, comparar o buscar rápidamente entre bloques de datos. En el lenguaje ensamblador, se utilizan ciertas instrucciones para capturar cadenas con formato y realizar operaciones con ellas.
+
+* MOVC: Esta instrucción permite transferir un carácter de una cadena. 
+* MOVW: Esta instrucción permite transferir una palabra de una cadena.
+* CMPC: Este comando es utilizado para comparar un carácter de una cadena.
+* CMPW: Esta instrucción es utilizada para comparar una palabra de una cadena.
+* SCAC: Esta instrucción permite buscar un carácter de una cadena.
+* SCAW: Esta instrucción se utiliza para buscar una palabra de una cadena.
+* LODC: Esta instrucción permite cargar un carácter de una cadena.
+* LODW: Esta instrucción es utilizada para cargar una palabra de una cadena.
+* STOC: Esta instrucción permite guardar un carácter de una cadena.
+* STOW: Esta instrucción es utilizada para guardar una palabra de una cadena.
+
 # 2.9 - Instrucciones aritméticas
+* ADC: Adición con carreo. Lleva a cabo la suma de dos operandos y suma uno al resultado en caso de que la bandera CF esté activada, esto es, en caso de que exista acarreo. El resultado se guarda en el operando destino. 
+* ADD: Adición de los operandos. Suma los dos operandos y guarda el resultado en el operando destino.
+* DIV: División sin signo. El divisor puede ser un byte o palabra y es el operando que se le da a la instrucción. Si el divisor es de 8 bits se toma como dividendo el registro de 16 bits AX y si el divisor es de 16 bits se tomara como dividendo el registro par DX:AX, tomando como palabra alta DX y como baja AX. Si el divisor fue un byte el cociente se almacena en el registro AL y el residuo en AH, sí fue una palabra el cociente se guarda en AX y el residuo en DX.
+* IDIV: División con signo. Consiste básicamente en lo mismo que la instrucción DIV, solo que esta última realiza la operación con signo. 
+* MUL: Multiplicación sin signo. El ensamblador asume que el multiplicando sera del mismo tamaño que el del multiplicador, por lo tanto multiplica el valor almacenado en el registro que se le da como operando por el que se encuentre contenido en AH si el multiplicador es de 8 bits o por AX si el multiplicador es de 16 bits. Cuando se realiza una multiplicación con valores de 8 bits el resultado se almacena en el registro AX y cuando la multiplicación es con valores de 16 bits el resultado se almacena en el registro par DX:AX.
+* IMUL: Multiplicación de dos enteros con signo. Este comando hace lo mismo que el anterior, solo que si toma en cuenta los signos de las cantidades que se multiplican. Los resultados se guardan en los mismos registros que en la instrucción MUL.
+* SBB: Substracción con acarreo. Esta instrucción resta los operandos y resta uno al resultado si CF está activada. El operando fuente siempre se resta del destino. Este tipo de substracción se utiliza cuando se trabaja con cantidades de 32 bits.
+* SUB: Substracción. Resta el operando fuente del destino.
+
 # 2.10 - Manipulación de la pila
+La manipulación de la pila es una técnica fundamental en la programación en ensamblador que permite a los programadores almacenar y recuperar valores de forma eficiente. En ensamblador, la pila es una estructura de datos que se utiliza para almacenar temporalmente valores y direcciones de retorno durante la ejecución del programa.
+
+Las instrucciones de la pila en ensamblador incluyen PUSH, que coloca un valor en la parte superior de la pila, y POP, que retira el valor de la parte superior de la pila. También hay instrucciones que permiten mover datos dentro de la pila, como MOV y XCHG.
+
+Además, la pila se utiliza comúnmente en la implementación de funciones y subrutinas, donde los valores de los registros y las direcciones de retorno se almacenan en la pila antes de que la función o subrutina se ejecute. Una vez que la función o subrutina ha terminado de ejecutarse, los valores se recuperan de la pila y se restauran los registros y la dirección de retorno.
+
+La manipulación de la pila es esencial para garantizar que los programas en ensamblador funcionen correctamente y de manera eficiente. Sin la capacidad de almacenar y recuperar valores de la pila, muchos programas serían mucho más difíciles de escribir y menos eficientes.
+
 # 2.11 - Obtención de cadena con representación decimal
 # 2.12 - Instrucciones lógicas
 # 2.13 - Desplazamiento y rotación
