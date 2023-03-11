@@ -604,6 +604,9 @@ Leer datos por medio del teclado de la computadora y hacer uso de dichos datos.
 En este ejercicio se utiliza la entrada del teclado para obtener datos que se almacenan en variables durante la ejecución del programa. Esto permite al usuario interactuar con el programa en tiempo real y proporciona una experiencia más dinámica. Para obtener los datos del teclado, se utiliza llamadas al sistema para realizar operaciones de entrada/salida en la consola. En comparación con prácticas anteriores, donde los datos se incluían en el código, esta práctica es más flexible y permite una mayor personalización de la entrada de datos.
 
 ## Metodología
+![image](https://user-images.githubusercontent.com/111660292/224464599-8c37d72a-ac8c-452a-9aa9-5a7d0ca6abc2.png)
+![image](https://user-images.githubusercontent.com/111660292/224464607-2c68b57f-b310-4c87-9bdf-b437b0601d3a.png)
+
 En este programa se definen variables y constantes en la sección .data para ser usadas durante la ejecución del programa. La variable "numero" será utilizada para almacenar el número ingresado por el usuario.
 
 En la sección .text, se inicia la ejecución del programa. Primero se utiliza la llamada al sistema para imprimir un mensaje en la salida estándar, utilizando los registros eax, ebx, ecx y edx para especificar el mensaje a imprimir y su longitud. Luego se repite este proceso con otras variables y mensajes.
@@ -611,6 +614,7 @@ En la sección .text, se inicia la ejecución del programa. Primero se utiliza l
 Finalmente, se utiliza la función exit para terminar el programa y se cargan los valores 1 y 0 en los registros eax y ebx antes de salir. En resumen, el programa utiliza llamadas al sistema para interactuar con el usuario y mostrar mensajes en la consola.
 
 ## Resultados
+![image](https://user-images.githubusercontent.com/111660292/224464632-25fb400b-97f8-4434-84d8-0857d15edd8f.png)
 
 ## Análisis
 Con el código que se presenta en esta práctica, se introduce una nueva metodología para programar en ensamblador que nos permite interactuar con el usuario para que este pueda ingresar información en tiempo de ejecución. Esto amplía las posibilidades de creación de programas en ensamblador, permitiéndonos crear aplicaciones más complejas y personalizadas que pueden ser utilizadas por los mismos usuarios. Esta nueva metodología sustituye la forma anterior de trabajar, en la que los datos eran predefinidos en el código y limitaban la interacción del usuario con el programa.
