@@ -87,12 +87,196 @@ Además, la pila se utiliza comúnmente en la implementación de funciones y sub
 
 La manipulación de la pila es esencial para garantizar que los programas en ensamblador funcionen correctamente y de manera eficiente. Sin la capacidad de almacenar y recuperar valores de la pila, muchos programas serían mucho más difíciles de escribir y menos eficientes.
 
-# 2.11 - Obtención de cadena con representación decimal
-# 2.12 - Instrucciones lógicas
-# 2.13 - Desplazamiento y rotación
-# 2.14 - Obtención de una cadena con la representación hexadecimal
-# 2.15 - Captura y almacenamiento de datos numéricos
-# 2.16 - Operaciones básicas sobre archivos de disco
+# 2.11 Obtención de cadena con representación decimal
+
+En este modo, los datos son proporcionados directamente como parte de la instrucción. Ejemplo:
+```
+Mov AX,34h ;
+Copia en AX el número 34h hexadecimal Mov CX,10 ;
+Copia en CX el número 10 en decimal
+.COMMENT
+Programa: PushPop.ASM
+Descripción: Este programa demuestra el uso de las instrucciones para el manejo de la pila, implementando la instrucción XCHG con Push y Pop
+MODEL tiny
+.CODE
+
+Inicio: ;Punto de entrada al programa
+Mov AX,5 ;AX=5
+Mov BX,10 ;BX=10
+Push AX ;Pila=5
+Mov AX,BX ;AX=10
+Pop BX ;BX=5
+Mov AX,4C00h ;Terminar programa y salir al DOS
+Int 21h ;
+END Inicio
+END
+```
+
+# 2.12 Instrucciones lógicas
+
+### AND
+Realiza la conjunción de los operandos bit por bit. Sintaxis y ejemplo:
+```
+AND destino, fuente
+
+AND ax, bx
+```
+
+### NOT
+Lleva a cabo la negación bit por bit del operando destino. Sintaxis y ejemplo:
+```
+NOT destino
+
+NOT ax
+```
+
+### OR
+La instrucción OR lleva a cabo, bit por bit, la disyunción inclusiva lógica de los dos operandos. Sintaxis y ejemplo:
+```
+OR destino, fuente
+
+OR ax,bx
+```
+
+### XOR
+Su función es efectuar bit por bit la disyunción exclusiva lógica de los dos operandos. Sintaxis y ejemplo:
+```
+XOR destino, fuente
+
+XOR ax, bx
+```
+
+### NEG
+Genera el complemento a 2 del operando destino y lo almacena en este mismo operando. Sintaxis y ejemplo:
+```
+NEG destino
+
+NEG ax
+```
+
+### TEST
+Realiza una conjunción, bit por bit, de los operandos, pero a diferencia de AND esta instrucción no coloca el resultado en el operando destino, solo tiene efecto sobre el estado de las banderas.
+```
+TEST destino, fuente
+
+TEST ax, bx
+```
+
+# 2.13 Desplazamiento y rotación
+Las instrucciones de corrimiento, que son parte de la capacidad lógica de la 
+computadora, pueden realizar las siguientes acciones: 
+1. Hacer referencia a un registro o dirección de memoria. 
+2. Recorre bits a la izquierda o a la derecha. 
+3. Recorre hasta 8 bits en un byte, 16 bits en una palabra y 32 bits en una palabra doble. 
+4. Corrimiento lógico (sin signo) o aritmético (con signo).
+
+### Desplazamiento o corrimiento de bits hacia la derecha
+
+Los corrimientos hacia la derecha (SHR y SAR) mueven los bits hacia la derecha en el registro designado. El bit recorrido fuera del registro mete la bandera de acarreo. Las instrucciones de corrimiento a la derecha estipulan datos lógicos (sin signo) o aritméticos (con signo):
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/61950097/224454471-d581a3f7-bab2-49e2-9afe-e2869afd7db3.png" width=500>
+</p>
+
+SAR se difiere de SHR en un punto importante **SAR** utiliza el bit de signo para llenar el bit vacante de más a la izquierda. De esta manera, los valores positivos y negativos retienen sus signos. Las siguientes instrucciones relacionadas ilustran SAR y datos con signo en los que el signo es un bit 1:
+
+En especial, los corrimientos a la derecha son útiles para (dividir entre 2) obtener mitades de valores y son mucho más rápidas que utilizar una operación de división. Al terminar una operación de corrimiento, puede utilizar la instrucción JC (Salta si hay acarreo) para examinar el bit desplazado a la bandera de acarreo.
+
+### Desplazamiento o corrimiento de bits a la izquierda
+
+Los corrimientos hacia la izquierda (SHL y SAL) mueven los bits a la izquierda, en el registro designado. SHL y SAL son idénticos en su operación. El bit desplazado fuera del registro ingresa a la bandera de acarreo. Las instrucciones de corrimiento hacia la izquierda estipulan datos lógicos (sin signo) y aritméticos (con signo).
+
+- **SHL:** Desplazamiento lógico a la izquierda 
+- **SAL:** Desplazamiento aritmético a la izquierda
+
+Los corrimientos a la izquierda llenan con cero el bit de más a la derecha. Como resultado de esto, SHL y SAL don idénticos. Los corrimientos a la izquierda en especial son útiles para duplicar valores y son mucho más rápidos que usar una operación de multiplicación. Al terminar una operación de corrimiento, puede utilizar la instrucción JC (Salta si hay acarreo) para examinar el bit que ingreso a la bandera de acarreo. 
+
+### Rotación de bits (desplazamiento circular)
+
+Las instrucciones de rotación, que son parte de la capacidad lógica de la computadora, pueden realizar las siguientes acciones: 
+
+1. Hacer referencia a un byte o a una palabra. 
+2. Hacer referencia a un registro o a memoria. 
+3. Realizar rotación a la derecha o a la izquierda. El bit que es desplazado fuera llena el espacio vacante en la memoria o registro y también se copia en la bandera de acarreo. 
+4. Realizar rotación hasta 8 bits en un byte, 16 bits en una palabra y 32 bits en una palabra doble. 
+5. Realizar rotación lógica (sin signo) o aritmética (con signo).
+
+### Rotación a la derecha
+Las rotaciones a la derecha (ROR y RCR) desplazan a la derecha los bits en el registro designado. Las instrucciones de rotación a la derecha estipulan datos lógicos (sin signo) o aritméticos (con signo). 
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/61950097/224457701-a0476830-de8a-4bf9-ae26-3972ee908644.png" width=500>
+</p>
+
+RCR provoca que la bandera de acarreo participe en la rotación. Cada bit que se desplaza fuera de la derecha se mueve al CF y el bit del CF se mueve a la posición vacante de la izquierda.
+
+### Rotación a la izquierda de bits
+
+Las rotaciones a la izquierda (ROL y RCL) desplazan a la izquierda los bits del registro designado. Las instrucciones de rotación a la izquierda estipulan datos lógicos (sin signo) y aritméticos (con signo):
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/61950097/224458182-e4e52890-e457-4753-9508-2ddfd32395d1.png" width=500>
+</p>
+
+De manera similar a RCR, RCL también provoca que la bandera de acarreo participe en la rotación. Cada bit que se desplaza fuera por la izquierda se mueve al CF, y el bit del CF se mueve a la posición vacante de la derecha. Puede usar la instrucción JC (salta si hay acarreo) para comprobar el bit rotado hacia la CF en el extremo de una operación de rotación.
+
+# 2.14 Obtención de una cadena con la representación hexadecimal
+
+La conversión entre numeración binaria y hexadecimal es sencilla. Lo primero que se hace para una conversión de un número binario a hexadecimal es dividirlo en grupos de 4 bits, empezando de derecha a izquierda. En caso de que el último grupo (el que quede más a la izquierda) sea menor de 4 bits se rellenan los faltantes con ceros. Tomando como ejemplo el número binario 101011 lo dividimos en grupos de 4 bits y nos queda: 
+```
+10; 1011 
+```
+Rellenando con ceros el último grupo (el de la izquierda): 
+
+```
+0010; 1011 
+```
+después tomamos cada grupo como un número independiente y consideramos su valor en decimal: 
+
+```
+0010 = 2; 1011 = 11 
+```
+
+Pero como no podemos representar este número hexadecimal como 211 porqué sería un error, tenemos que sustituir todos los valores mayores a 9 por su respectiva representación en hexadecimal, con lo que obtenemos: 
+
+```
+2BH (Donde la H representa la base hexadecimal) 
+```
+
+Para convertir un número de hexadecimal a binario solo es necesario invertir estos pasos: se toma el primer dígito hexadecimal y se convierte a binario, y luego el segundo, y así sucesivamente hasta completar el número.
+
+# 2.15 Captura y almacenamiento de datos numéricos
+
+Esta representación está basada en la notación científica, esto es, representar un número en dos partes: su mantisa y su exponente. Poniendo como ejemplo el número 1234000, podemos representarlo como **1.123*10^6**, en esta última notación el exponente nos indica el número de espacios que hay que mover el espacio hacia la derecha para obtener el resultado original. En caso de que el exponente fuera negativo nos estaría indicando el número de espacios que hay que recorrer el punto decimal hacia la izquierda para obtener el original. 
+
+### Proceso de creación de un programa 
+
+Para la creación de un programa es necesario seguir cinco pasos: diseño del algoritmo, codificación del mismo, su traducción a lenguaje máquina, la prueba del programa y la depuración. 
+
+En la etapa de diseño se plantea el problema a resolver y se propone la mejor solución, creando diagramas esquemáticos utilizados para el mejor planteamiento de la solución. 
+
+La codificación del programa consiste en escribir el programa en algún lenguaje de programación; en este caso específico en ensamblador, tomando como base la solución propuesta en el paso anterior. 
+
+La traducción al lenguaje máquina es la creación del programa objeto, esto es, el programa escrito como una secuencia de ceros y unos que pueda ser interpretado por el procesador. 
+
+La prueba del programa consiste en verificar que el programa funcione sin errores, o sea, que haga lo que tiene que hacer.
+
+# 2.16 Operaciones básicas sobre archivos de disco
+
+### Servicios de la interrupción 16h para manejo del teclado.
+
+- **Función 00h.** Lee un carácter. Esta función maneja las teclas del teclado de 83 teclas, pero no acepta entrada de las teclas adicionales en el teclado ampliado de  101 teclas. Retorna en al el carácter, ah el código de rastreo si al=0 es una tecla de función extendida.
+
+- **Función 01h.** Determina si un carácter está presente.
+- **Función 02h.** Regresa el estado actual de las teclas shift.
+- **Función 10h.** Lectura de un carácter del teclado.
+- **Función 11h.** Determina si está presente un carácter.
+
+- - **MOVS.** Mueve un byte, palabra o palabra doble desde una localidad en memoria direccionada por SI a otra localidad direccionada por DI.
+
+- - **LODS.** Carga desde una localidad de memoria direccionada por SI un byte en AL, una palabra en AX o una palabra doble en EAX.
+
+- - **STOS.** Almacena el contenido de los registros AL, AX, o EAX en la memoria direccionada por SI.
 
 # Práctica #1 - Medio sumador en Minecraft utilizando compuertas lógicas básicas
 ## Resumen
