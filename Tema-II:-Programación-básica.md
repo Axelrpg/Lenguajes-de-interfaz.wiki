@@ -636,6 +636,8 @@ El objetivo de esta práctica, es conocer a fondo la instrucción jmp y como uti
 Los saltos incondicionales son instrucciones que siempre se ejecutan y no están sujetas a ninguna condición. Estas instrucciones permiten al programa saltar a una nueva dirección y se usan para crear estructuras como bucles, subrutinas, condicionales y otros tipos de estructuras de control de flujo.
 
 ## Metodología
+![image](https://user-images.githubusercontent.com/111660292/226085064-859779ac-fb6f-4a81-8524-ea5634145cf4.png)
+
 En este código, empezamos definiendo una sección de datos donde se crean dos cadenas de texto con "Etiqueta 1" y "Etiqueta 2" seguidas de caracteres especiales para saltar de línea y terminar la línea. También se definen dos constantes para conocer la longitud de las cadenas en el futuro. Luego, se define una sección de memoria no inicializada.
 
 El programa inicia con la etiqueta "_start" y salta incondicionalmente a la sección etiqueta2, la cual imprime "etiqueta 2" en la pantalla. La sección etiqueta1, por su parte, solamente imprime "etiqueta 1".
@@ -643,6 +645,7 @@ El programa inicia con la etiqueta "_start" y salta incondicionalmente a la secc
 Usando el número 4, llamamos a la función write del sistema para imprimir el resultado y con el número 1, llamamos a la función exit. Finalmente, la interrupción 0x80 se invoca para llamar a la función de escritura del sistema. Después, se llama a la función write y exit para hacer un salto de línea y terminar el programa con la función exit, cargando los valores 1 y 0 en los registros eax y ebx antes de salir.
 
 ## Resultados
+![image](https://user-images.githubusercontent.com/111660292/226085125-505e75ee-d1b6-4dc7-8203-fdfc6e696715.png)
 
 ## Análisis
 La practica pudo completarse de manera exitosa y obteniendo los resultados esperados demostrando la funcionalidad que podemos tener en nuestro código al implementar los saltos incondicionales así como también aprender mejor como es que se funcionan e imaginar como podríamos aplicarlos en situaciones más complejas.
@@ -664,6 +667,8 @@ El objetivo de esta práctica, es conocer a fondo la instrucción je y como util
 Los saltos condicionales son un tipo de instrucciones en programación que permiten al programa saltar a una nueva dirección solo si se cumple cierta condición. Estos son útiles para crear estructuras de selección, como "if" o "switch", donde se toma una decisión basada en si una condición se cumple o no.
 
 ## Metodología
+![image](https://user-images.githubusercontent.com/111660292/226085037-670fd7c8-86da-400a-ab0e-a6ea61dc25c7.png)
+
 En primer lugar, en la sección .data definimos una cadena de caracteres que almacenará un mensaje de error y determinamos su longitud en la variable lonmsg. Además, reservamos un byte de memoria en la sección .bss para almacenar el resultado de la división.
 
 Luego, en el punto de entrada de nuestro programa, movemos los valores necesarios para realizar la operación aritmética a los registros correspondientes. Realizamos una comparación para verificar si el divisor es cero. Si es así, se salta a la etiqueta "escero" y se muestra el mensaje de error. En caso contrario, se realiza la división mediante la instrucción "div ebx". El resultado se convierte en un carácter ASCII correspondiente al dígito numérico obtenido, que se almacena en la memoria reservada en la sección .bss.
@@ -671,6 +676,7 @@ Luego, en el punto de entrada de nuestro programa, movemos los valores necesario
 Finalmente, imprimimos el resultado en la pantalla utilizando la función write del sistema con el número 4 y llamamos a la función exit con el valor 1. Invocamos la interrupción del sistema con int 0x80 para realizar estas acciones. Después de esto, agregamos un salto de línea y finalizamos el programa utilizando la función exit y cargando los valores 1 y 0 en los registros eax y ebx.
 
 ## Resultados
+![image](https://user-images.githubusercontent.com/111660292/226085138-57ad54ff-7358-47ea-b77d-3df6b71bf695.png)
 
 ## Análisis
 La práctica se llevó a cabo de manera satisfactoria, logrando obtener los resultados deseados y demostrando cómo los saltos condicionales pueden ser utilizados para prevenir errores en nuestro código. En este caso, se utilizó un salto condicional para desviar el flujo del programa y mostrar un mensaje de error en caso de que se intente realizar una división entre cero. Esto permitió asegurar el correcto funcionamiento del programa y evitar errores indeseados.
@@ -692,6 +698,8 @@ El objetivo de esta práctica es comenzar a realizar programas más complejos en
 En esta práctica vamos a utilizar la entrada por teclado para obtener dos números ingresados por el usuario y luego realizar una división entre ellos. Para lograr esto, vamos a combinar lo aprendido en las prácticas #6 y #11 y utilizar los conocimientos adquiridos para crear un programa que sea capaz de tomar los números ingresados por el usuario y procesarlos mediante código ensamblador.
 
 ## Metodología
+![image](https://user-images.githubusercontent.com/111660292/226085098-95079558-c1bb-4f67-ba99-370963567847.png)
+
 En la práctica, se definen variables en las secciones .data y .bss del programa. En la sección .data, se definen dos mensajes de texto, uno para solicitar un número al usuario y otro para mostrar un mensaje de error si se ingresa cero. En la sección .bss, se definen dos variables, "Numero" y "resultado", que se utilizarán para almacenar los valores ingresados por el usuario y el resultado de la división.
 
 El programa comienza en el punto de entrada "_start". Primero, se muestra el mensaje de texto para solicitar un número al usuario, y luego se lee un solo byte desde la entrada estándar y se almacena en la variable "Numero". Después, el programa convierte el valor ingresado de ASCII a entero y verifica si es cero. Si es cero, el programa salta a la etiqueta "escero" y muestra el mensaje de error en la salida estándar. Si el valor ingresado es distinto de cero, el programa divide el valor por dos y almacena el resultado en la variable "resultado". Luego, convierte el resultado de nuevo de entero a ASCII y lo muestra en la salida estándar.
@@ -699,6 +707,7 @@ El programa comienza en el punto de entrada "_start". Primero, se muestra el men
 Finalmente, se llama a la función del sistema para imprimir una nueva línea y se utiliza la función exit para finalizar el programa, cargando los valores 1 y 0 en los registros eax y ebx. En general, este programa utiliza los saltos condicionales para evitar errores en caso de que se ingrese un valor cero y realiza una división si se ingresa un número distinto de cero.
 
 ## Resultados
+![image](https://user-images.githubusercontent.com/111660292/226085146-161db7b2-51b2-4c11-9ccc-1f3af7e46583.png)
 
 ## Análisis
 En esta práctica, logramos obtener los resultados deseados al aplicar los conocimientos adquiridos en prácticas previas. Aunque el proceso tuvo cierta complejidad, sobre todo con la conversión del número de entrada de ASCII, finalmente pudimos culminar con éxito la tarea.
