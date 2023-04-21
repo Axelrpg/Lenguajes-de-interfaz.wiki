@@ -90,3 +90,75 @@ Macro1                   →         Se llama a la macro Macro1.
 .Exit                    →         Inicio del segmento final.
 
 End                      →         Fin del programa.
+
+# Práctica #1 - Operación lógica AND
+
+## Resumen
+Este código realizará una operación que combina dos valores utilizando el operador AND. Luego, el resultado se convertirá en una cadena de caracteres utilizando el código ASCII correspondiente. Finalmente, se mostrará en la pantalla el mensaje "El resultado es: " seguido del valor del resultado.
+
+## Objetivo
+Conocer y aplicar el funcionamiento de realizar operaciones lógicas para ayudar a resolver pequeñas problematicas con ayuda de ensamblador.
+
+## Introducción
+Este es un ejemplo de programa en ensamblador que muestra cómo realizar una operación lógica y después imprimir el resultado en la pantalla. A pesar de que el lenguaje ensamblador puede parecer complejo, el código es en realidad sencillo y se divide en diferentes partes que establecen variables y constantes, y la sección principal donde se realiza la operación y se muestra el resultado. Conociendo cómo funciona la estructura del programa, es posible aplicar este conocimiento para resolver problemas similares en el futuro.
+
+## Metodología
+
+## Resultados
+
+## Análisis
+EL resultado se obtuvo sin dificultades. De esta manera vemos que con los conocimientos adquiridos hasta el momento, han sido de gran ayuda para entender cada vez más los siguientes problemas que se nos presenten.
+
+## Conclusiones
+En resumen, el programa que se ha presentado es una muestra simple de cómo se puede escribir un código en lenguaje ensamblador para llevar a cabo una operación lógica y mostrar el resultado en la pantalla. A pesar de que el lenguaje ensamblador pueda parecer complejo, el programa es fácil de entender, y se compone de varias partes que definen variables y constantes, y la sección principal donde se realiza la operación y se muestra el resultado en la pantalla.
+
+## Referencias
+* Las instrucciones del ensamblador. (n.d.). https://moisesrbb.tripod.com/unidad4.htm#unidad411
+
+# Práctica #2 - Operación lógica OR
+
+## Resumen
+El programa realiza una operación lógica OR entre dos valores, convierte el resultado a su representación ASCII y lo muestra por pantalla junto con una cadena de caracteres.
+
+## Objetivo
+Conocer y aplicar el funcionamiento de realizar operaciones lógicas para ayudar a resolver pequeñas problematicas con ayuda de ensamblador.
+
+## Introducción
+El código presentado es un programa en ensamblador que realiza la operación lógica OR entre dos valores y muestra el resultado en pantalla. Aunque pueda parecer complejo debido al lenguaje ensamblador, en realidad es un ejemplo sencillo que utiliza secciones para definir variables y constantes, y emplea conceptos básicos que se han aprendido en la materia.
+
+## Metodología
+
+## Resultados
+
+## Análisis
+Al igual que el código anterior, es una práctica sumamente sencilla de resolver. Por lo tanto, no requiere de mucha comprensión para llegar a intuir al resultado al que deberemos llegar al final de la práctica.
+
+## Conclusiones
+A través de prácticas sencillas en lenguaje ensamblador, como la que se presenta en el código para realizar una operación lógica OR y mostrar el resultado, se pueden adquirir conocimientos sobre el uso de estas operaciones y cómo aplicarlas para resolver problemas simples. Es un buen punto de partida para aprender más sobre el lenguaje ensamblador y su uso en la programación de computadoras.
+
+## Referencias
+* Las instrucciones del ensamblador. (n.d.). https://moisesrbb.tripod.com/unidad4.htm#unidad411
+
+# Práctica #3 - Par o impar
+
+## Resumen
+Este código es un ejemplo de un programa en lenguaje ensamblador que determina si un número es par o impar y muestra el resultado en la pantalla utilizando interrupciones del sistema operativo. Para hacerlo, utiliza la operación lógica AND para verificar si el número es divisible por dos y salta a diferentes etiquetas en función del resultado obtenido. En resumen, el programa es una demostración de cómo utilizar las operaciones lógicas en ensamblador para resolver un problema específico y mostrar el resultado utilizando las funciones del sistema operativo.
+
+## Objetivo
+Aplicar conocimientos de saltos condicionales y de operaciones lógicas dando resolución a una pequeña problemática.
+
+## Introducción
+En el lenguaje ensamblador, las operaciones lógicas se refieren al manejo de valores binarios o bits, que pueden representar valores booleanos como 0 y 1. Estas operaciones pueden ser muy útiles para resolver problemas simples, como determinar si un número es par o impar, y luego imprimir un mensaje que indique el resultado.
+
+## Metodología
+
+## Resultados
+
+## Análisis
+En esta práctica hacemos uso de conocimientos pasados y recientes para resolver esta problemática que no es muy difícil de analizar y comprender, obteniendo los resultados imaginados y dando cumplimiento al objetivo planteado al comienzo.
+
+## Conclusiones
+En resumen, este programa práctico utiliza operaciones lógicas para determinar si un número es par o impar, y mostrar el resultado en la pantalla. Es un ejemplo claro de cómo las operaciones lógicas pueden ser útiles en la resolución de problemas. En el código, se utiliza la operación AND para verificar si el número es par o impar y luego se emplea la instrucción JZ (Jump if Zero) para saltar a diferentes etiquetas, según el resultado obtenido. Este programa ilustra cómo las operaciones lógicas pueden ser utilizadas en la programación para lograr ciertas tareas y solucionar problemas específicos.
+
+## Referencias
+* Ensamblador - numero pares impares y cero. (s. f.). https://www.lawebdelprogramador.com/foros/Ensamblador/1603028-numero-pares-impares-y-cero.html
