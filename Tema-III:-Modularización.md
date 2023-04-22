@@ -103,8 +103,14 @@ Conocer y aplicar el funcionamiento de realizar operaciones lógicas para ayudar
 Este es un ejemplo de programa en ensamblador que muestra cómo realizar una operación lógica y después imprimir el resultado en la pantalla. A pesar de que el lenguaje ensamblador puede parecer complejo, el código es en realidad sencillo y se divide en diferentes partes que establecen variables y constantes, y la sección principal donde se realiza la operación y se muestra el resultado. Conociendo cómo funciona la estructura del programa, es posible aplicar este conocimiento para resolver problemas similares en el futuro.
 
 ## Metodología
+![image](https://user-images.githubusercontent.com/111660292/233759247-ecb5a8cf-52e3-47f8-8aac-cffaa4ee8c85.png)
+
+Este programa escrito en lenguaje ensamblador realiza una operación AND entre los valores 2 y 1, y luego imprime el resultado en la consola. El programa tiene tres secciones: .data, .bss y .text. La sección .data se utiliza para definir variables y constantes, en este caso, la cadena de caracteres "El resultado es:" y algunos valores hexadecimales para dar formato a la impresión por pantalla. La sección .bss se utiliza para definir variables no inicializadas, en este caso, la variable resultado. La sección .text es donde se escribe el código principal del programa. El punto de inicio se indica con la directiva global _start.
+
+En el código principal, primero se cargan los valores 2 y 1 en los registros al y bl, respectivamente. Luego se realiza la operación AND entre ambos valores utilizando la instrucción and al, bl. El resultado se almacena en la variable resultado, a la que se le agrega el valor ASCII del carácter '0'. Luego se utiliza la interrupción 0x80 del sistema operativo para imprimir la cadena "El resultado es:" por pantalla. Finalmente, se usa nuevamente la interrupción 0x80 para imprimir el valor almacenado en la variable resultado en la consola.
 
 ## Resultados
+![image](https://user-images.githubusercontent.com/111660292/233759333-4dc4eccf-fc2b-4161-85c4-6098a277480c.png)
 
 ## Análisis
 EL resultado se obtuvo sin dificultades. De esta manera vemos que con los conocimientos adquiridos hasta el momento, han sido de gran ayuda para entender cada vez más los siguientes problemas que se nos presenten.
@@ -127,8 +133,12 @@ Conocer y aplicar el funcionamiento de realizar operaciones lógicas para ayudar
 El código presentado es un programa en ensamblador que realiza la operación lógica OR entre dos valores y muestra el resultado en pantalla. Aunque pueda parecer complejo debido al lenguaje ensamblador, en realidad es un ejemplo sencillo que utiliza secciones para definir variables y constantes, y emplea conceptos básicos que se han aprendido en la materia.
 
 ## Metodología
+![image](https://user-images.githubusercontent.com/111660292/233759356-402dfb14-43ac-45e1-b6a5-d90e946c384b.png)
+
+En la sección .data se define una cadena de caracteres que se imprimirá por pantalla junto a dos caracteres especiales que indican un salto de línea y un retorno de carro. La constante "lonmsg" se define como la longitud de esta cadena de caracteres. En la sección .bss se reserva un byte de memoria para almacenar el resultado de una operación. El código principal del programa se encuentra en la sección .text y comienza con la etiqueta "_start" que se marca como global. En este caso, el programa realiza la operación lógica OR entre los valores 2 y 1, convierte el resultado a su representación ASCII y lo almacena en la posición de memoria reservada en la sección .bss. Luego, se utiliza la interrupción del sistema operativo para imprimir la cadena de caracteres y el valor almacenado en la variable resultado por pantalla. Finalmente, el programa termina con la interrupción del sistema operativo para salir del programa. Esto se hace mediante la carga de los registros necesarios para realizar las interrupciones correspondientes.
 
 ## Resultados
+![image](https://user-images.githubusercontent.com/111660292/233759429-4d9a94dc-6169-4451-b4f5-6923b890e2e5.png)
 
 ## Análisis
 Al igual que el código anterior, es una práctica sumamente sencilla de resolver. Por lo tanto, no requiere de mucha comprensión para llegar a intuir al resultado al que deberemos llegar al final de la práctica.
@@ -151,8 +161,20 @@ Aplicar conocimientos de saltos condicionales y de operaciones lógicas dando re
 En el lenguaje ensamblador, las operaciones lógicas se refieren al manejo de valores binarios o bits, que pueden representar valores booleanos como 0 y 1. Estas operaciones pueden ser muy útiles para resolver problemas simples, como determinar si un número es par o impar, y luego imprimir un mensaje que indique el resultado.
 
 ## Metodología
+![image](https://user-images.githubusercontent.com/111660292/233759765-3c71d9ca-cc0f-46b2-aeda-cb16352add5b.png)
+
+El programa inicia definiendo dos mensajes de texto, "Es par" y "Es impar", cada uno seguido por los caracteres de nueva línea y retorno de carro. También se definen dos constantes que indican la longitud de cada mensaje.
+Luego, el programa entra en la sección del código principal, etiquetada como "_start". Aquí, se cargan los valores 7 y 1 en los registros al y bl, respectivamente.
+
+El programa utiliza la operación lógica AND para determinar si el número en al es par o impar. Si el número es par, el resultado será cero, estableciendo la bandera de cero (ZF) en 1. Si el número es impar, el resultado será 1, estableciendo la bandera de cero en 0.
+Después, el programa usa la instrucción jz (jump if zero) para saltar a la etiqueta "espar" si la bandera de cero está establecida, lo que significa que el número es par. Si la bandera de cero no está establecida, el programa salta a la siguiente instrucción, que muestra el mensaje de texto "Es impar".
+
+En la etiqueta "espar", el programa muestra el mensaje de texto "Es par" utilizando interrupciones del sistema operativo. Luego, el programa salta a la etiqueta "salir".
+
+En la etiqueta "salir", el programa utiliza interrupciones del sistema operativo para salir del programa.
 
 ## Resultados
+![image](https://user-images.githubusercontent.com/111660292/233759789-287c58c2-7e83-42aa-b217-2bf1a7e7f381.png)
 
 ## Análisis
 En esta práctica hacemos uso de conocimientos pasados y recientes para resolver esta problemática que no es muy difícil de analizar y comprender, obteniendo los resultados imaginados y dando cumplimiento al objetivo planteado al comienzo.
@@ -175,8 +197,26 @@ Conocer y aplicar las estructuras de control en lenguaje ensamblador de manera s
 En programación, las estructuras de control son elementos clave que permiten dirigir el flujo de ejecución del programa. Con ellas, se pueden tomar decisiones, repetir bloques de código y desplazarse a diferentes partes del programa en función de determinadas condiciones. En este caso, nos centraremos en la estructura de control "IF".
 
 ## Metodología
+![image](https://user-images.githubusercontent.com/111660292/233759926-debe1ed8-ce80-4bd3-bd8f-596456cce492.png)
+
+El código comienza con la definición de una variable llamada "resultado" de un byte de tamaño que se usará para almacenar el resultado de una comparación.
+
+Luego, se declara la etiqueta _start como el punto de entrada del programa.
+
+Las líneas mov eax, 5 y mov ebx, 9 asignan los valores 5 y 9 a las variables eax y ebx, respectivamente.
+
+La línea cmp eax, 6 compara el valor de eax con 6. Si es igual, se salta a la etiqueta "funcionif", y si no es igual, se salta a la etiqueta "funcionelse".
+
+La etiqueta "funcionif" mueve el valor 1 a la variable ebx, mientras que la etiqueta "funcionelse" mueve el valor 0 a la variable ebx.
+
+La etiqueta "salir" agrega 48 al valor de ebx para convertirlo en el código ASCII correspondiente al número, y luego mueve el valor de ebx a la variable resultado.
+
+Para imprimir el valor de la variable resultado en la consola, se utilizan las llamadas al sistema int 0x80. Primero, se asignan los valores 4 y 1 a eax y ebx, respectivamente, para indicar que se escribirá en la consola. Luego, se asignan el valor de resultado a ecx y el valor 1 a edx para indicar la longitud de los datos a escribir (1 byte).
+
+Por último, se utiliza la llamada al sistema int 0x80 para salir del programa, con eax establecido en 1 para indicar que el programa se está cerrando y ebx establecido en 0 para indicar que no se produjo un error.
 
 ## Resultados
+![image](https://user-images.githubusercontent.com/111660292/233759983-ed998509-8c51-4cb0-87cb-df739905a455.png)
 
 ## Análisis
 Aplicar los conocimientos para resolver esta pequeña problemática fue muy sencilla, logrando cumplir el objetivo y obteniendo los resultados esperados satisfactoriamente.
@@ -199,8 +239,24 @@ Conocer y aplicar las estructuras de control en lenguaje ensamblador de manera s
 Las estructuras de control son mecanismos esenciales en la programación, ya que permiten controlar la manera en que un programa se ejecuta. Estas estructuras facilitan la toma de decisiones, la repetición de bloques de código y la capacidad de saltar a diferentes secciones del programa en función de ciertas condiciones. En esta ocasión, se abordará específicamente la estructura de control "For".
 
 ## Metodología
+![image](https://user-images.githubusercontent.com/111660292/233760052-ca593201-b1a4-4c8a-909d-0f786c75f95f.png)
+
+Este programa es un bucle que suma los números impares del 1 al 3n, donde n es un valor dado por el usuario.
+
+Primero se define una sección .bss donde se reserva un byte para almacenar el resultado de la suma de los números impares. Luego, se define la sección .text, donde se declara la etiqueta _start como el punto de entrada del programa.
+
+En la etiqueta _start se inicializan los registros eax, ebx, y edx con los valores 0, 1 y 0, respectivamente. Se utiliza un bucle for para iterar desde 3 hasta 3n, donde n es un valor dado por el usuario y se almacena en el registro ecx.
+
+Dentro del bucle, se duplica el valor del contador de ciclo (que se almacena en edx) y se utiliza la operación AND con el valor 1 para determinar si es impar. Si el resultado es 1, se salta a la etiqueta "impar". De lo contrario, se continúa con el ciclo.
+
+En la etiqueta "impar", se suma el valor del ciclo actual (almacenado en ecx) a la variable acumuladora (almacenada en eax). Luego, se continúa con el ciclo.
+
+Después de que se completa el ciclo, se agrega 48 al valor de la variable acumuladora (para convertirla en el código ASCII correspondiente al número) y se mueve el resultado a la variable "resultado". Luego, se utilizan las interrupciones del sistema operativo para imprimir el valor de la variable resultado en la consola.
+
+Finalmente, se utiliza la interrupción del sistema operativo int 0x80 nuevamente para salir del programa. eax se establece en 1 para indicar que el programa se está cerrando y ebx se establece en 0 para indicar que no se produjo un error.
 
 ## Resultados
+![image](https://user-images.githubusercontent.com/111660292/233760046-18e59f17-611a-4c17-970f-6d2891a7d20f.png)
 
 ## Análisis
 Conocer más acerca de este tema resulta sencillo en la teoría y en la práctica, por lo que, los resultados esperados y obtenidos fueron exitosos.
