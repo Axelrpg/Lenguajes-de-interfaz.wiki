@@ -162,3 +162,51 @@ En resumen, este programa práctico utiliza operaciones lógicas para determinar
 
 ## Referencias
 * Ensamblador - numero pares impares y cero. (s. f.). https://www.lawebdelprogramador.com/foros/Ensamblador/1603028-numero-pares-impares-y-cero.html
+
+# Practica #4 - If
+
+## Resumen
+El siguiente código es un programa que compara dos números y muestra el resultado por pantalla. Este programa utiliza las operaciones básicas del lenguaje ensamblador, tales como mover valores de un lugar a otro (mov), comparar valores (cmp), saltar a una dirección de memoria específica si el resultado de la comparación es igual a cero (jz) o si no es cero (jnz), y realizar una interrupción en el sistema operativo para mostrar el resultado (int 0x80).
+
+## Objetivo
+Conocer y aplicar las estructuras de control en lenguaje ensamblador de manera similar a como sucedería en otros lenguajes de programación.
+
+## Introducción
+En programación, las estructuras de control son elementos clave que permiten dirigir el flujo de ejecución del programa. Con ellas, se pueden tomar decisiones, repetir bloques de código y desplazarse a diferentes partes del programa en función de determinadas condiciones. En este caso, nos centraremos en la estructura de control "IF".
+
+## Metodología
+
+## Resultados
+
+## Análisis
+Aplicar los conocimientos para resolver esta pequeña problemática fue muy sencilla, logrando cumplir el objetivo y obteniendo los resultados esperados satisfactoriamente.
+
+## Conclusiones
+El siguiente programa es un ejemplo de cómo se puede utilizar el lenguaje ensamblador para realizar operaciones aritméticas y utilizar la estructura de control "IF". Aunque es un programa simple, demuestra cómo se pueden utilizar estas herramientas de bajo nivel para resolver problemas específicos y cómo se pueden aplicar en el desarrollo de aplicaciones de sistemas operativos de bajo nivel.
+
+## Referencias
+¿Cómo hacer un IF en assembler? (s. f.). https://www.todopic.com.ar/foros/index.php?topic=15674.0
+
+# Practica #5 - For
+
+## Resumen
+El siguiente código es un ejemplo de cómo se puede utilizar un bucle for para realizar operaciones aritméticas simples y mostrar los resultados por pantalla. El programa utiliza una combinación de instrucciones básicas de ensamblador y llamadas al sistema para realizar estas operaciones y luego imprimir el resultado en la consola. A través del uso de instrucciones como mov, and, sub y add, se llevan a cabo las operaciones aritméticas necesarias para obtener una suma al final del proceso.
+
+## Objetivo
+Conocer y aplicar las estructuras de control en lenguaje ensamblador de manera similar a como sucedería en otros lenguajes de programación.
+
+## Introducción
+Las estructuras de control son mecanismos esenciales en la programación, ya que permiten controlar la manera en que un programa se ejecuta. Estas estructuras facilitan la toma de decisiones, la repetición de bloques de código y la capacidad de saltar a diferentes secciones del programa en función de ciertas condiciones. En esta ocasión, se abordará específicamente la estructura de control "For".
+
+## Metodología
+
+## Resultados
+
+## Análisis
+Conocer más acerca de este tema resulta sencillo en la teoría y en la práctica, por lo que, los resultados esperados y obtenidos fueron exitosos.
+
+## Conclusiones
+En resumen, el código que utiliza operaciones aritméticas y estructuras de control como el bucle for es un ejemplo eficaz de cómo se puede tener un mayor control sobre el hardware y la memoria del sistema mediante el lenguaje ensamblador. Aunque pueda resultar complicado para aquellos no familiarizados con el lenguaje, ofrece un mayor rendimiento y eficiencia en aplicaciones de bajo nivel. Con los conocimientos básicos que se han adquirido hasta el momento, se puede comprender el tema con facilidad.
+
+## Referencias
+¿Cómo hacer un FOR en ensamblador? (s. f.). https://www.todopic.com.ar/foros/index.php?topic=14625.0
