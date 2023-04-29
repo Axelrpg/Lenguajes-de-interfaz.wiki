@@ -266,3 +266,10 @@ En resumen, el código que utiliza operaciones aritméticas y estructuras de con
 
 ## Referencias
 ¿Cómo hacer un FOR en ensamblador? (s. f.). https://www.todopic.com.ar/foros/index.php?topic=14625.0
+
+![image](https://user-images.githubusercontent.com/111660292/235283831-19460a63-c5c4-498e-bece-69458aa1a982.png)
+![image](https://user-images.githubusercontent.com/111660292/235283870-381d0ae6-bdbd-4f4c-a0d7-cfbd53609c8a.png)
+
+
+![image](https://user-images.githubusercontent.com/111660292/235283846-2664981a-2d29-4a6a-bd6d-5cef4acf0089.png)
+![image](https://user-images.githubusercontent.com/111660292/235283881-1e04ead9-f226-47fc-a69e-f5c08c2ac829.png)
