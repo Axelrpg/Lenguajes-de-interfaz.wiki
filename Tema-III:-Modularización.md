@@ -267,9 +267,65 @@ En resumen, el código que utiliza operaciones aritméticas y estructuras de con
 ## Referencias
 ¿Cómo hacer un FOR en ensamblador? (s. f.). https://www.todopic.com.ar/foros/index.php?topic=14625.0
 
+# Practica #6 - Procedimiento
+
+## Resumen
+En esta práctica se verá el funcionamiento de los procedimientos en ensamblador, realizando la impresión de un mensaje para notar su influencia en el flujo de ejecución del código y cómo puede ayudarnos a reutilizar código o evitar tener que escribir código repetitivo.
+
+## Objetivo
+Conocer el funcionamiento de los Procedimientos en NASM y aplicarlos en la resolución de una problemática.
+
+## Introducción
+Los procedimientos son fragmentos de código que se encargan de realizar una tarea específica y se utilizan para dividir programas más grandes en partes más manejables y reutilizables. Son una herramienta útil para hacer que los programas sean más modulares y fáciles de mantener, ya que se pueden definir una vez y utilizar en diferentes partes del programa. Además, los procedimientos hacen que el código sea más fácil de leer y entender, ya que las partes repetitivas se pueden encapsular en procedimientos con nombres descriptivos.
+
+## Metodología
 ![image](https://user-images.githubusercontent.com/111660292/235283831-19460a63-c5c4-498e-bece-69458aa1a982.png)
+
+En el programa, primero se definen dos mensajes utilizando la sección .data. Cada mensaje se termina con un carácter de nueva línea y de retorno de carro, y se establece un byte final en cero para indicar el final del mensaje. La longitud de cada mensaje se calcula utilizando la directiva equ y la etiqueta $.
+
+En la sección .text, se define una etiqueta llamada "imprime", que se utiliza para imprimir en la consola utilizando la llamada al sistema write y la interrupción 0x80 del kernel de Linux. La instrucción "ret" se utiliza para devolver el control al llamador.
+
+En la etiqueta _start, se carga la dirección de msg1 en el registro ecx y la longitud de msg1 en edx. Luego se llama a la etiqueta imprime para imprimir el mensaje msg1. Después, se carga el valor 1 en el registro eax para indicar la llamada al sistema exit. El valor 0 se carga en el registro ebx y se realiza una interrupción 0x80 para salir del programa. En resumen, este programa imprime un mensaje en la consola y luego sale del programa.
+
+## Resultados
 ![image](https://user-images.githubusercontent.com/111660292/235283870-381d0ae6-bdbd-4f4c-a0d7-cfbd53609c8a.png)
 
+## Análisis
+Obtener el resultado final con el esperado fue sencillo, logrando imprimir un mensaje para dar muestra del funcionamiento de los Procedimientos en NASM.
 
+## Conclusiones
+Los procedimientos son una herramienta importante en la programación, ya que permiten escribir bloques de código que realizan una tarea específica y reutilizarlos en diferentes partes del programa. Esto hace que el código sea más fácil de entender y mantener, ya que los bloques de código repetitivos pueden ser encapsulados en procedimientos con nombres descriptivos. Además, el uso de procedimientos hace que los programas sean más modulares y legibles, lo que mejora su calidad y eficiencia en general. En resumen, el uso de procedimientos puede ahorrar tiempo y esfuerzo en la programación y mejorar la calidad del código.
+
+## Referencias
+* Procedimientos Y Macros En Lenguaje Ensamblador | Monografías Plus. (s. f.). https://www.monografias.com/docs/Procedimientos-Y-Macros-En-Lenguaje-Ensamblador-FKAL9CYMZ#:~:text=Procedimiento.,vez%20en%20el%20c%C3%B3digo%20fuente.
+
+# Práctica #7 - Macro
+## Resumen
+Este código muestra cómo imprimir mensajes en la consola utilizando las llamadas al sistema proporcionadas por el sistema operativo. También se utiliza una macro definida por el usuario para simplificar la impresión de mensajes en la consola.
+
+## Objetivo
+Conocer y aplicar los Macros en NASM facilitando la impresión de mensajes.
+
+## Introducción
+Los macros son una funcionalidad esencial en la programación en ensamblador que permite definir código que se puede reutilizar. Un macro es un bloque de instrucciones que se pueden definir en una sola línea y se pueden llamar varias veces en diferentes partes del programa. Se pueden utilizar para agrupar instrucciones que se repiten con frecuencia o para definir instrucciones personalizadas que no se encuentran en la lista de instrucciones nativas.
+
+## Metodología
 ![image](https://user-images.githubusercontent.com/111660292/235283846-2664981a-2d29-4a6a-bd6d-5cef4acf0089.png)
+
+En el código presentado se define una macro llamada "imprime" que simplifica la tarea de imprimir mensajes en la consola. Esta macro recibe dos argumentos: el mensaje que se desea imprimir y la longitud del mensaje. La macro utiliza una llamada al sistema write, pero su funcionamiento se simplifica mediante la agrupación de las instrucciones en una sola línea de código. Esto permite llamar a la macro "imprime" cada vez que se quiera imprimir un mensaje, evitando tener que escribir la llamada al sistema write cada vez.
+
+En la sección .data se define el mensaje y su longitud correspondiente. Los caracteres de salto de línea y retorno de carro se representan mediante los códigos ASCII 10 y 13, respectivamente.
+
+En la sección .text, la macro "imprime" se utiliza para imprimir el mensaje definido anteriormente, pasando los argumentos necesarios a la macro. Finalmente, el programa finaliza su ejecución utilizando la llamada al sistema exit.
+
+## Resultados
 ![image](https://user-images.githubusercontent.com/111660292/235283881-1e04ead9-f226-47fc-a69e-f5c08c2ac829.png)
+
+## Análisis
+Los resultados fueron satisfactorios y se da cumplimiento al objetivo de la práctica.
+
+## Conclusiones
+Los macros son una herramienta muy útil que permiten simplificar la escritura de código y aumentar la legibilidad y mantenibilidad del mismo. Al definir una serie de instrucciones que se pueden llamar múltiples veces, los macros eliminan la necesidad de escribir código repetitivo y reducen la cantidad de líneas de código que deben ser escritas manualmente.
+
+## Referencias
+* Procedimientos Y Macros En Lenguaje Ensamblador | Monografías Plus. (s. f.). https://www.monografias.com/docs/Procedimientos-Y-Macros-En-Lenguaje-Ensamblador-FKAL9CYMZ#:~:text=Procedimiento.,vez%20en%20el%20c%C3%B3digo%20fuente.
