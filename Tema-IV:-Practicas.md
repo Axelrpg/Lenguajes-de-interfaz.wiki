@@ -211,7 +211,7 @@ Fue desarrollado por empresas con el objetivo de estandarizar la forma en que se
 
 El uso del puerto USB en el lenguaje ensamblador tiene dos objetivos principales: optimizar el rendimiento de los periféricos y aprovechar al máximo sus capacidades, así como permitir la creación de nuevos periféricos.
 
-# Practica #1 
+# Practica #1 - Pantalla
 
 ## Resumen
 El programa en lenguaje ensamblador proporcionado tiene como objetivo principal mostrar texto en la pantalla de la computadora, aplicando formatos y colores específicos. Utiliza una macro llamada "imprime" para configurar los registros requeridos y realizar las llamadas al sistema correspondientes para imprimir el texto en la pantalla. También define datos estáticos, como cadenas de texto y códigos de control de escape, que se utilizan para personalizar la apariencia del texto impreso.
