@@ -205,7 +205,6 @@ El código del ejemplo anterior está escrito para Turbo Pascal, a pesar de que 
 
 # 4.6 Programación de puerto USB
 
-
 El USB (Universal Serial Bus) es un estándar ampliamente utilizado en la industria que define los cables, conectores y protocolos para la conexión, comunicación y suministro de energía a dispositivos y periféricos.
 
 Fue desarrollado por empresas con el objetivo de estandarizar la forma en que se conectan los periféricos a los equipos. Aunque la versión 1.0 se lanzó en 1996, su adopción generalizada comenzó con la especificación 1.1 en 1998.
@@ -230,28 +229,28 @@ El programa proporcionado tiene como objetivo imprimir texto en la salida están
 
 **Definición de una macro:**
 
-%macro imprime 2
-    mov eax, 4
-    mov ebx, 1
-    mov ecx, %1
-    mov edx, %2
-    int 0x80
-%endmacro
+`%macro imprime 2`
+    `mov eax, 4`
+    `mov ebx, 1`
+    `mov ecx, %1`
+    `mov edx, %2`
+    `int 0x80`
+`%endmacro`
 
 En esta sección, se define una macro llamada "imprime" que toma dos argumentos. Esta macro se utiliza para imprimir una cadena de texto en la salida estándar. Los valores de los argumentos se utilizan para configurar los registros necesarios para llamar a la interrupción del sistema "int 0x80" y realizar la llamada al sistema para imprimir el texto.
 
 
 **Definición de secciones de datos:**
 
-section .data
-    texto db "----------texto----------"
-    lontexto equ $-texto
+`section .data`
+    `texto db "----------texto----------"`
+    `lontexto equ $-texto`
 
-    codigo db 0x1b, "[33;46m",0x1b,"[2j",0x1b,"[5;20f"
-    loncodigo equ $-codigo
+    `codigo db 0x1b, "[33;46m",0x1b,"[2j",0x1b,"[5;20f"`
+    `loncodigo equ $-codigo`
 
-    codigo2 db 0x1b, "[33;46m"
-    loncodigo2 equ $-codigo2
+    `codigo2 db 0x1b, "[33;46m"`
+    `loncodigo2 equ $-codigo2`
 
 En esta sección, se definen diferentes datos estáticos utilizados en el programa. Estos datos incluyen cadenas de texto y códigos de control de escape utilizados para cambiar el formato y el color de la salida en la terminal.
 
@@ -262,25 +261,27 @@ La variable "lontexto" se utiliza para calcular la longitud de la cadena "texto"
 
 **Definición de la sección de texto y punto de entrada:**
 
-section .text
-    global _start
+`section .text`
+    `global _start`
 
 _start:
 En esta sección, se define la sección de texto y se establece el punto de entrada del programa en la etiqueta "_start".
 
 **Llamadas a la macro "imprime":**
 
-imprime codigo, loncodigo
-imprime texto, lontexto
-imprime codigo2, loncodigo2
-imprime texto, lontexto
+`imprime codigo, loncodigo`
+`imprime texto, lontexto`
+`imprime codigo2, loncodigo2`
+`imprime texto, lontexto`
+
 Estas líneas llaman a la macro "imprime" con diferentes argumentos para imprimir el código de control de escape, el texto y los códigos de control de escape nuevamente.
 
 **Terminación del programa:**
 
-mov eax, 1
-mov ebx, 0
-int 0x80
+`mov eax, 1`
+`mov ebx, 0`
+`int 0x80`
+
 Estas instrucciones configuran los registros para realizar una llamada al sistema que termina el programa. La interrupción "int 0x80" con los valores adecuados en los registros causa la finalización del programa.
 
 ## Resultados
