@@ -211,3 +211,86 @@ El USB (Universal Serial Bus) es un estándar ampliamente utilizado en la indust
 Fue desarrollado por empresas con el objetivo de estandarizar la forma en que se conectan los periféricos a los equipos. Aunque la versión 1.0 se lanzó en 1996, su adopción generalizada comenzó con la especificación 1.1 en 1998.
 
 El uso del puerto USB en el lenguaje ensamblador tiene dos objetivos principales: optimizar el rendimiento de los periféricos y aprovechar al máximo sus capacidades, así como permitir la creación de nuevos periféricos.
+
+# Practica #1 
+
+## Resumen
+El programa en lenguaje ensamblador proporcionado tiene como objetivo principal mostrar texto en la pantalla de la computadora, aplicando formatos y colores específicos. Utiliza una macro llamada "imprime" para configurar los registros requeridos y realizar las llamadas al sistema correspondientes para imprimir el texto en la pantalla. También define datos estáticos, como cadenas de texto y códigos de control de escape, que se utilizan para personalizar la apariencia del texto impreso.
+
+## Objetivo
+Realizar impresiones en la salida estándar, aplicando formatos y colores específicos en la terminal.
+
+## Introducción
+El programa proporcionado tiene como objetivo imprimir texto en la salida estándar de manera personalizada, utilizando códigos de control de escape para aplicar formatos y colores específicos en la terminal. Para lograr esto, el programa utiliza una combinación de instrucciones y macros para configurar los registros necesarios y realizar llamadas al sistema que permiten obtener el resultado deseado.
+
+## Metodología
+
+**Código**
+![Imagen de WhatsApp 2023-06-05 a las 01 53 48](https://github.com/Axelrpg/Lenguajes-de-interfaz/assets/111660292/3ada8efa-d95e-4b7c-94f7-79e2b22a00e3)
+
+**Definición de una macro:**
+
+%macro imprime 2
+    mov eax, 4
+    mov ebx, 1
+    mov ecx, %1
+    mov edx, %2
+    int 0x80
+%endmacro
+
+En esta sección, se define una macro llamada "imprime" que toma dos argumentos. Esta macro se utiliza para imprimir una cadena de texto en la salida estándar. Los valores de los argumentos se utilizan para configurar los registros necesarios para llamar a la interrupción del sistema "int 0x80" y realizar la llamada al sistema para imprimir el texto.
+
+
+**Definición de secciones de datos:**
+
+section .data
+    texto db "----------texto----------"
+    lontexto equ $-texto
+
+    codigo db 0x1b, "[33;46m",0x1b,"[2j",0x1b,"[5;20f"
+    loncodigo equ $-codigo
+
+    codigo2 db 0x1b, "[33;46m"
+    loncodigo2 equ $-codigo2
+
+En esta sección, se definen diferentes datos estáticos utilizados en el programa. Estos datos incluyen cadenas de texto y códigos de control de escape utilizados para cambiar el formato y el color de la salida en la terminal.
+
+La cadena de texto "texto" contiene el texto que se imprimirá.
+La variable "lontexto" se utiliza para calcular la longitud de la cadena "texto".
+"codigo" y "codigo2" son códigos de control de escape utilizados para cambiar el formato y el color de la salida en la terminal.
+"loncodigo" y "loncodigo2" se utilizan para calcular la longitud de los códigos de control de escape.
+
+**Definición de la sección de texto y punto de entrada:**
+
+section .text
+    global _start
+
+_start:
+En esta sección, se define la sección de texto y se establece el punto de entrada del programa en la etiqueta "_start".
+
+**Llamadas a la macro "imprime":**
+
+imprime codigo, loncodigo
+imprime texto, lontexto
+imprime codigo2, loncodigo2
+imprime texto, lontexto
+Estas líneas llaman a la macro "imprime" con diferentes argumentos para imprimir el código de control de escape, el texto y los códigos de control de escape nuevamente.
+
+**Terminación del programa:**
+
+mov eax, 1
+mov ebx, 0
+int 0x80
+Estas instrucciones configuran los registros para realizar una llamada al sistema que termina el programa. La interrupción "int 0x80" con los valores adecuados en los registros causa la finalización del programa.
+
+## Resultados
+![Imagen de WhatsApp 2023-06-05 a las 01 53 15](https://github.com/Axelrpg/Lenguajes-de-interfaz/assets/111660292/97e4578e-ef8a-4b8f-a256-862fb18c7f47)
+
+## Análisis
+El programa imprime texto con formatos y colores personalizados, creando una presentación visualmente atractiva en la terminal de manera correcta.
+
+## Conclusiones
+En resumen, el programa presentado ilustra cómo es posible personalizar y controlar la apariencia del texto impreso en la terminal mediante el uso de códigos de control de escape. Mediante el uso de macros y llamadas al sistema, el programa permite modificar el formato y el color del texto, lo que crea una experiencia visualmente atractiva. Este enfoque directo en la programación de bajo nivel ofrece un alto nivel de precisión y flexibilidad, lo cual resulta beneficioso en diversas aplicaciones, como interfaces de usuario basadas en la terminal, presentaciones gráficas y visualización de datos.
+
+## Referencias
+* N/A
