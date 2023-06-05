@@ -192,9 +192,13 @@ La palabra clave "Assembler" se utiliza para indicarle a Turbo Pascal que la rut
 Ejemplo:
 
 `Procedure Limpia_Pantalla;             →                 Declaracion del procedimiento en Pascal.`
+
 `Assembler;                             →                 Instrucción que indica que el código estará escrito en ensamblador.`
+
 `AsmMov AX,0600h                        →                 Mover 0600h al registro AX.`
+
 `Int 10h                                →                 Iniciar servicio 06h de la interrupción 10h, es decir, limpiar pantalla.`
+
 `End                                    →                 Fin del procedimiento.`
 
 El código del ejemplo anterior está escrito para Turbo Pascal, a pesar de que parece ser un programa de ensamblador.
