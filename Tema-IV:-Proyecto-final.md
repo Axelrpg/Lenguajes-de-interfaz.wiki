@@ -9,7 +9,7 @@ El proyecto trata de resolver la problematica de crear un programa que permita a
 
 # Metodología
 
-**Código**
+## Código
 ![image](https://github.com/Axelrpg/Lenguajes-de-interfaz/assets/111660292/65cf55dc-26a0-4570-a253-38a47df05606)
 
 En la sección .data, se definen las cadenas de texto utilizadas para solicitar al usuario la cantidad de números a sumar, ingresar cada número y mostrar el resultado. Las variables len_amount, len_number y len_result almacenan las longitudes de estas cadenas.
